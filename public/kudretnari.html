@@ -1,278 +1,477 @@
 <!DOCTYPE html>
 <html lang="az">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Herbal Bazar</title>
   <link rel="icon" href="/favicon.ico?v=2" sizes="any">
   <link rel="icon" type="image/png" href="/favicon.png?v=2">
   <link rel="apple-touch-icon" href="/favicon.png?v=2">
-<meta name="msapplication-TileImage" content="/favicon.png?v=2">
-<meta name="msapplication-TileColor" content="#000000">
-<meta name="theme-color" content="#000000">
-  <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="herbal-bazar.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kudret Narı (300 ml – 40 AZN) – Alış və Sifariş | Herbal Bazar</title>
+  <meta name="description" content="Kudret Narı (300 ml bankada – 40 AZN) – mədə, bağırsaq və həzm sistemi üçün 100% təbii məhsul. Stokda var (50+ banka), WhatsApp ilə sifariş – Herbal Bazar.">
+
+  <!-- Favicons -->
+  <meta name="msapplication-TileColor" content="#000000">
+  <meta name="theme-color" content="#000000">
+  <meta name="msapplication-navbutton-color" content="#000000">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
   <style>
-    /* Temel stil */
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
+      font-family: 'Inter', sans-serif;
+      background-color: #000;
+      color: #cfcfcf;
+      line-height: 1.8;
+      display: flex;
+      justify-content: center;
+    }
+
+    .container {
+      max-width: 600px;
+      width: 100%;
+      padding: 20px;
+    }
+
+    h2, .main-title {
       font-family: 'Architects Daughter', cursive;
-      background-color: #0a0a0a;
-      color: #eee;
-    }
-    a { text-decoration: none; color: inherit; }
-    h2 { color: #8e44ad; text-align: center; margin-top: 40px; }
-
-    /* Slider */
-    .slider {
-      position: relative;
-      width: 100%;
-      height: 500px;
-      overflow: hidden;
-      margin-bottom: 50px;
-    }
-    .slides {
-      display: flex;
-      width: 300%; /* 3 slide */
-      height: 100%;
-      transition: all 0.5s ease-in-out;
-    }
-    .slide {
-      width: 100%;
-      flex-shrink: 0;
-      height: 100%;
-      background-size: cover;
-      background-position: center;
-
-      <div class="slide-content">
-  <h1>Təbii</h1>
-  <p>Sağlamlığa faydalı</p>
-  <a href="#" class="btn">Daha Fazla</a>
-</div>
-
-      
-    }
-    .slider-nav {
-      position: absolute;
-      top: 50%;
-      width: 100%;
-      display: flex;
-      justify-content: space-between;
-      transform: translateY(-50%);
-    }
-    .slider-nav button {
-      background-color: rgba(142, 68, 173, 0.7);
-      border: none;
-      padding: 10px 15px;
       color: #fff;
-      font-size: 20px;
-      cursor: pointer;
-      border-radius: 5px;
-      transition: background 0.3s;
-    }
-    .slider-nav button:hover { background-color: #8e44ad; }
-
-    /* Ürün kartları */
-    .products {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 20px;
-      padding: 0 20px 50px;
-    }
-    .card {
-      background-color: #111;
-      border-radius: 15px;
-      overflow: hidden;
       text-align: center;
-      padding: 15px;
-      transition: transform 0.3s;
+      font-size: 28px;
+      margin: 30px 0;
     }
-    .card:hover { transform: scale(1.05); }
-    .card img { width: 100%; border-radius: 10px; }
-    .card h3 { margin: 10px 0; color: #8e44ad; }
-    .card p { font-size: 14px; color: #ccc; }
-    .card button {
-      margin-top: 10px;
+
+    .product-card {
+      background-color: #0a0a0a;
+      border-radius: 20px;
+      padding: 25px;
+      border: 1px solid #1a1a1a;
+      text-align: center;
+    }
+
+    .product-image {
+      width: 100%;
+      border-radius: 15px;
+      margin-bottom: 20px;
+    }
+
+    .price-tag {
+      display: inline-block;
+      margin: 10px 0 25px;
       padding: 10px 20px;
-      border: none;
-      border-radius: 8px;
-      background-color: #8e44ad;
-      color: #fff;
+      border: 2px dashed #fff9c4;
+      border-radius: 12px;
+      font-size: 22px;
+      color: #fff9c4;
+      font-family: 'Architects Daughter', cursive;
       font-weight: bold;
-      cursor: pointer;
-      transition: background 0.3s;
     }
-    .card button:hover { background-color: #6f2a9f; }
+
+    .content {
+      text-align: left;
+    }
+
+    .content h1 {
+      font-family: 'Architects Daughter', cursive;
+      font-size: 22px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid #222;
+      padding-bottom: 10px;
+      color: #fff9c4;
+      text-align: left;
+    }
+
+    .content h2 {
+      font-family: 'Architects Daughter', cursive;
+      font-size: 19px;
+      text-align: left;
+      margin-top: 30px;
+      color: #fff9c4;
+      border-left: 3px solid #fff9c4;
+      padding-left: 12px;
+      margin-bottom: 15px;
+    }
+
+    .content p {
+      margin-bottom: 15px;
+      color: #cfcfcf;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .content ul {
+      padding-left: 0;
+      list-style: none;
+      margin-bottom: 20px;
+    }
+
+    .content li {
+      margin-bottom: 12px;
+      padding-left: 25px;
+      position: relative;
+      color: #cfcfcf;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .content li::before {
+      content: "🌿";
+      position: absolute;
+      left: 0;
+      top: 2px;
+    }
+
+    .content h2.warning {
+      color: #ff5252;
+      border-left-color: #ff5252;
+    }
+
+    .highlight-box {
+      background-color: rgba(255, 249, 196, 0.08);
+      border-radius: 12px;
+      padding: 20px;
+      margin: 25px 0;
+      border-left: 4px solid #fff9c4;
+    }
+
+    .highlight-box p {
+      margin: 0;
+      color: #fff9c4;
+    }
+
+    .nav-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin: 35px 0;
+      flex-wrap: nowrap;
+    }
+
+    .btn {
+      flex: 1;
+      text-align: center;
+      padding: 10px 15px;
+      background-color: #000;
+      border: 1px solid #fff9c4;
+      color: #fff9c4;
+      text-decoration: none;
+      border-radius: 10px;
+      font-family: 'Architects Daughter', cursive;
+      font-size: 15px;
+      font-weight: bold;
+      transition: 0.3s;
+      white-space: nowrap;
+      max-width: 140px;
+    }
+
+    .btn:hover {
+      background-color: #fff9c4;
+      color: #000;
+    }
+
+    .instagram-footer {
+      margin-top: 20px;
+      padding: 15px 0;
+      border-top: 1px solid #1a1a1a;
+      text-align: center;
+    }
+
+    .instagram-footer a {
+      color: #fff;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-family: 'Architects Daughter', cursive;
+      font-size: 18px;
+      transition: color 0.3s;
+    }
+
+    .instagram-footer a:hover {
+      color: #fff9c4;
+    }
+
+    .instagram-footer img {
+      width: 28px;
+      height: 28px;
+      border-radius: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #555;
+      font-size: 13px;
+    }
+
+    @media (max-width: 480px) {
+      .main-title {
+        font-size: 24px;
+      }
+
+      .content h1 {
+        font-size: 20px;
+      }
+
+      .content h2 {
+        font-size: 17px;
+      }
+
+      .btn {
+        padding: 8px 10px;
+        font-size: 14px;
+        max-width: 120px;
+      }
+
+      .price-tag {
+        font-size: 18px;
+        padding: 8px 15px;
+      }
+    }
   </style>
+<style id="ig-unified-css">
+  .instagram-footer {
+    text-align: center !important;
+    padding: 24px 0 12px !important;
+    border-top: none !important;
+    margin: 16px 0 6px !important;
+  }
+  .instagram-footer a {
+    display: inline-flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 8px !important;
+    color: #E1306C !important;
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    text-decoration: none !important;
+  }
+  .instagram-footer img {
+    width: 60px !important;
+    height: 60px !important;
+    object-fit: cover !important;
+    border-radius: 14px !important;
+    display: block !important;
+    margin: 0 !important;
+  }
+</style>
+  <link rel="canonical" href="https://www.herbal-az.store/kudretnari.html">
+  <meta property="og:type" content="product">
+  <meta property="og:locale" content="az_AZ">
+  <meta property="og:site_name" content="Herbal Bazar">
+  <meta property="og:url" content="https://www.herbal-az.store/kudretnari.html">
+  <meta property="og:title" content="Kudret Narı (300 ml – 40 AZN) – Alış və Sifariş | Herbal Bazar">
+  <meta property="og:description" content="Kudret Narı (300 ml bankada – 40 AZN) – mədə, bağırsaq və həzm sistemi üçün 100% təbii məhsul. Stokda var (50+ banka), WhatsApp ilə sifariş – Herbal Bazar.">
+  <meta property="og:image" content="https://www.herbal-az.store/images/kudretnari.jpg">
+  <meta property="og:availability" content="instock">
+  <meta property="product:price:amount" content="40">
+  <meta property="product:price:currency" content="AZN">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Kudret Narı (300 ml)",
+  "description": "Kudret Narı (300 ml bankada – 40 AZN) – mədə, bağırsaq və həzm sistemi üçün 100% təbii məhsul. Stokda var (50+ banka), WhatsApp ilə sifariş – Herbal Bazar.",
+  "brand": {
+    "@type": "Brand",
+    "name": "Herbal Bazar"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://www.herbal-az.store/kudretnari.html",
+    "priceCurrency": "AZN",
+    "price": "40.00",
+    "availability": "https://schema.org/InStock",
+    "seller": {
+      "@type": "Organization",
+      "name": "Herbal Bazar",
+      "url": "https://www.herbal-az.store/"
+    }
+  },
+  "image": "https://www.herbal-az.store/images/kudretnari.jpg"
+}
+  </script>
 </head>
 <body>
 
-<div class="slider">
-  <div class="slides">
-    <!-- Slider 1 -->
-    <div class="slide">
-      <video autoplay muted loop>
-        <source src="images/Tebii-Caylar-1.mp4" type="video/mp4">
-      </video>
-      <div class="slide-content">
-        <h2>Təbii Bitkilər</h2>
-        <p>Orqanik qarışıq çaylarla gününüzü canlandırın.</p>
+<div class="container">
+  <h2 class="main-title">🌿 Sağlamlığın təməli təbiətdir</h2>
+
+  <article class="product-card">
+    <img src="/images/kudretnari.jpg" alt="Kudret Narı (Momordica charantia) - Mədə, bağırsaq və şəkər əleyhinə təbii bitki" class="product-image">
+    
+    <div class="price-tag">300ml bankada 40AZN</div>
+    <div style="display:inline-block;margin:8px 0 12px;padding:6px 14px;border-radius:999px;background:rgba(37,211,102,0.14);border:1px solid rgba(37,211,102,0.45);color:#8df5b5;font-size:14px;font-weight:700;">✅ Stokda var: 50+ banka</div>
+    <div style="margin:6px 0 18px;">
+      <a href="https://wa.me/994705470947?text=Salam%21%20Kudret%20Nar%C4%B1%20%28300%20ml%20bankada%20-%2040%20AZN%29%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m." target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;background:#25D366;color:#fff;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none;font-size:15px;">💬 Sifariş et / Satın al (WhatsApp)</a>
+    </div>
+
+    <div class="content">
+      <h1>🌿 Kudret Narı (Momordica charantia)</h1>
+      <p><strong>Kudret narı son illərdə Azərbaycanda və dünyada ən çox danışılan bitkilərdən biridir.</strong> Xalq təbabətində uzun illərdir istifadə olunan bu bitki xüsusilə mədə, bağırsaq, qəbizlik və qan şəkər problemləri ilə əlaqəli mövzularda ön plana çıxır. Ən geniş yayılmış istifadə forması isə zeytun yağında saxlanılmış kudret narıdır.</p>
+
+      <div class="highlight-box">
+        <p><strong>🫒 Zeytun yağı ilə istifadə:</strong> Bir çox insan məhz bu formada daha təsirli olduğunu bildirir. Zeytun yağı mədə selikli qişasını qoruyur, bağırsaq hərəkətini yaxşılaşdırır və kudret narının aktiv maddələrinin sorulmasını artırır.</p>
+      </div>
+
+      <h2>🧬 Kudret narı nədir?</h2>
+      <p>Kudret narı tropik iqlimdə yetişən, səthi çıxıntılı və acı dadlı bir meyvədir. Tərkibində:</p>
+      <ul>
+        <li>Güclü antioksidantlar</li>
+        <li>C vitamini</li>
+        <li>A vitamini</li>
+        <li>Lif</li>
+        <li>Flavonoidlər</li>
+        <li>Bitki mənşəli bioaktiv maddələr</li>
+      </ul>
+      <p>mövcuddur. Məhz bu maddələr onun sağlamlıqla bağlı təsirlərini izah edir.</p>
+
+      <h2>🍽️ Mədə üçün faydaları</h2>
+      <p>Kudret narı ən çox mədə problemləri üçün istifadə olunur.</p>
+      
+      <h2 style="font-size: 17px; color: #fff9c4; border-left: 2px solid #fff9c4; padding-left: 10px; margin-top: 20px;">Mədə yanması və qastrit</h2>
+      <ul>
+        <li>Zeytun yağında saxlanılmış kudret narı mədənin selikli qişasını örtərək qoruyucu təsir göstərə bilər.</li>
+        <li>Xalq arasında mədə yanması, qastrit və mədə xorası hallarında istifadə edilir.</li>
+      </ul>
+
+      <div class="highlight-box" style="border-left-color: #ff5252;">
+        <p style="color: #ff5252;"><strong>⚠️ Vacib qeyd:</strong> Bu, tibbi müalicəni əvəz etmir. Mədə xorasında həkim müalicəsi əsasdır, kudret narı yalnız əlavə dəstək kimi istifadə edilə bilər.</p>
+      </div>
+
+      <h2>🌀 Bağırsaq və qəbizlik üçün təsiri</h2>
+      <ul>
+        <li>Kudret narı liflə zəngindir. Lif bağırsaq hərəkətini artırır, nəcisin yumşalmasına kömək edir və qəbizliyi azalda bilər.</li>
+        <li>Zeytun yağı da bağırsağı yumşaldıcı təsirə malikdir.</li>
+        <li><strong>Kudret narı + zeytun yağı kombinasiyası</strong> qəbizlik üçün daha effektiv hesab olunur.</li>
+        <li>Müntəzəm və az miqdarda istifadə bağırsaq sistemini dəstəkləyə bilər.</li>
+      </ul>
+
+      <h2>🩸 Qan şəkərinə təsiri</h2>
+      <p>Kudret narı ən çox şəkər xəstəliyi (diabet) ilə əlaqəli araşdırmalarda gündəmə gəlir.</p>
+      <ul>
+        <li>Bitkinin tərkibində olan bəzi maddələr qan şəkərinin səviyyəsini azaltmağa kömək edə bilər.</li>
+        <li>İnsulin həssaslığını artıra bilər.</li>
+        <li>Xüsusilə 2-ci tip diabetlə bağlı bəzi araşdırmalar müsbət nəticələr göstərmişdir.</li>
+      </ul>
+
+      <div class="highlight-box" style="border-left-color: #ff5252;">
+        <p style="color: #ff5252;"><strong>⚠️ Amma çox vacib məqam:</strong> Əgər insan şəkər dərmanı və ya insulin istifadə edirsə, kudret narı ilə birlikdə qəbul edilməsi hipoqlikemiya (şəkərin həddindən artıq düşməsi) riski yarada bilər. Bu səbəbdən diabet xəstələri mütləq həkimlə məsləhətləşməlidir.</p>
+      </div>
+
+      <h2>🛡️ Xərçəng xəstəlikləri ilə bağlı iddialar</h2>
+      <p>Kudret narı haqqında ən çox yayılan məlumatlardan biri də onun xərçəngə qarşı təsiri olmasıdır.</p>
+      <ul>
+        <li>Laboratoriya səviyyəsində aparılmış bəzi araşdırmalarda hüceyrə səviyyəsində xərçəng hüceyrələrinin böyüməsinin ləngidilməsi müşahidə edilmişdir.</li>
+      </ul>
+
+      <div class="highlight-box" style="border-left-color: #ff5252;">
+        <p style="color: #ff5252;"><strong>❗ Çox vacib vurğulama:</strong><br>
+        • Bu nəticələr əsasən laboratoriya və heyvan tədqiqatlarına əsaslanır.<br>
+        • Kudret narı xərçəngi müalicə etmir.<br>
+        • Onkoloji müalicəni əvəz edə bilməz.<br>
+        • Sadəcə ümumi antioksidant təsir göstərə bilər.</p>
+      </div>
+
+      <h2>💪 İmmunitet sisteminə təsiri</h2>
+      <ul>
+        <li>Tərkibindəki C vitamini və antioksidantlar orqanizmi sərbəst radikallardan qoruyur.</li>
+        <li>İmmuniteti dəstəkləyə bilər.</li>
+        <li>Mövsümi xəstəliklərə qarşı müqaviməti artıra bilər.</li>
+        <li>Bu təsir xüsusilə balanslı qidalanma ilə birlikdə daha effektiv olur.</li>
+      </ul>
+
+      <h2>🫁 Qaraciyər üçün faydası</h2>
+      <ul>
+        <li>Bəzi mənbələr kudret narının qaraciyər funksiyasını dəstəklədiyini bildirir.</li>
+        <li>Antioksidant xüsusiyyətlər qaraciyərin zədələnməsinin qarşısını ala bilər.</li>
+        <li>Detoks prosesinə kömək edə bilər.</li>
+        <li>Amma yenə də bu sahədə geniş klinik sübutlar məhduddur.</li>
+      </ul>
+
+      <h2>☕ Necə hazırlanır?</h2>
+      <p><strong>Ən yayılmış üsul:</strong></p>
+      <ul>
+        <li>Təmizlənmiş kudret narı kiçik hissələrə bölünür.</li>
+        <li>Üzərinə zeytun yağı əlavə edilir.</li>
+        <li>Şüşə qabda saxlanılır.</li>
+        <li>Adətən səhər və axşam acqarına 1 çay qaşığı istifadə edilir.</li>
+        <li>2-3 banka fasiləsiz istifadə zamanı faydası bilinir.</li>
+      </ul>
+
+      <div class="highlight-box" style="border-left-color: #ff5252;">
+        <p style="color: #ff5252;"><strong>⚠️ Uzunmüddətli və yüksək dozada istifadə məsləhət deyil.</strong></p>
+      </div>
+
+      <h2 class="warning">⚠️ Kudret narının zərərləri və əks təsirləri</h2>
+      <p>Hər faydalı bitki kimi, kudret narının da bəzi riskləri var:</p>
+      
+      <h2 style="font-size: 17px; color: #ff5252; border-left: 2px solid #ff5252; padding-left: 10px; margin-top: 20px;">1. Həddindən artıq istifadə</h2>
+      <ul>
+        <li>Çox miqdarda qəbul qarın ağrısı, ishal, ürəkbulanma yarada bilər.</li>
+      </ul>
+
+      <h2 style="font-size: 17px; color: #ff5252; border-left: 2px solid #ff5252; padding-left: 10px; margin-top: 20px;">2. Hamiləlik dövrü</h2>
+      <ul>
+        <li>Hamilə qadınlara tövsiyə edilmir.</li>
+        <li>Uşaqlıq yığılmalarını artıra bilər.</li>
+      </ul>
+
+      <h2 style="font-size: 17px; color: #ff5252; border-left: 2px solid #ff5252; padding-left: 10px; margin-top: 20px;">3. Şəkər xəstələri üçün risk</h2>
+      <ul>
+        <li>Qan şəkərini çox aşağı sala bilər.</li>
+        <li>Diabet dərmanları ilə birlikdə istifadə təhlükəli ola bilər.</li>
+      </ul>
+
+      <h2 style="font-size: 17px; color: #ff5252; border-left: 2px solid #ff5252; padding-left: 10px; margin-top: 20px;">4. Aşağı təzyiq</h2>
+      <ul>
+        <li>Təzyiqi aşağı olan insanlarda başgicəllənmə yarada bilər.</li>
+      </ul>
+
+      <h2 style="font-size: 17px; color: #ff5252; border-left: 2px solid #ff5252; padding-left: 10px; margin-top: 20px;">5. Allergik reaksiyalar</h2>
+      <ul>
+        <li>Nadir hallarda allergiya mümkündür.</li>
+      </ul>
+
+      <h2 class="warning">📋 Nəticə</h2>
+      <p>Kudret narı xüsusilə <strong>mədə problemləri, bağırsaq və qəbizlik, qan şəkəri balansı və immunitet dəstəyi</strong> üçün xalq təbabətində geniş istifadə olunur.</p>
+      <p>Zeytun yağı ilə birlikdə istifadəsi daha yumşaq və sorulması daha rahat olduğu üçün daha çox tövsiyə edilir.</p>
+
+      <div class="highlight-box" style="border-left-color: #fff9c4;">
+        <p><strong>✔ Vacibdir ki:</strong><br>
+        • Tibbi müalicəni əvəz etmir<br>
+        • Xərçəng və diabet üçün əsas müalicə vasitəsi deyil<br>
+        • Həkim məsləhəti olmadan uzun müddət istifadə edilməməlidir</p>
       </div>
     </div>
 
-    <!-- Slider 2 -->
-    <div class="slide">
-      <video autoplay muted loop>
-        <source src="images/Tebii-Caylar-2.mp4" type="video/mp4">
-      </video>
-      <div class="slide-content">
-        <h2>Sağlamlıq Dəstəyi</h2>
-        <p>Bitki çaylarımız immunitetinizi gücləndirir.</p>
-      </div>
-    </div>
+    <nav class="nav-buttons">
+      <a href="/bitkiler.html" class="btn">⇦ Geri</a>
+      <a href="index.html" class="btn">🏠 Ana səhifə</a>
+      <a href="sarikantaron.html" class="btn">İrəli ⇨</a>
+    </nav>
 
-    <!-- Slider 3 -->
-    <div class="slide">
-      <video autoplay muted loop>
-        <source src="images/Tebii-Caylar-3.mp4" type="video/mp4">
-      </video>
-      <div class="slide-content">
-        <h2>Bitki Qarışımları</h2>
-        <p>Sağlam yaşamaq üçün təbii qarışıqlar.</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- Slider navigasyon butonları -->
-  <div class="slider-nav">
-    <button id="prev">&#10094;</button>
-    <button id="next">&#10095;</button>
-  </div>
-</div>
-
-
-  <!-- Ürünler -->
-  <h2>🌿 Herbal Bazar Məhsulları</h2>
-  <div class="products">
-    <div class="card">
-      <img src="images/mehsul1.jpg" alt="Product 1">
-      <h3>Bitki Çayları</h3>
-      <p><strong>Orqanik və təbii bitkilər paketlərdə.</strong></p>
-      <a href="/bitkiler.html" class="card-btn">Daha Ətraflı</a>
-    </div>
-    <div class="card">
-      <img src="images/yaglar.jpeg" alt="qatqısız təbii bitki yağları orqanik">
-      <h3>100% Saf Toxum Yağları</h3>
-      <p><strong>Qarazirə - -Balqabaq - Küngüt - Kətan - Qoz - Badam - Fındıq</strong></p>
-      <a href="/yagsixma" class="card-btn">Daha Ətraflı</a>
-    </div>
-    <div class="card">
-      <img src="images/banka.jpg" alt="Product 3">
-      <h3>Təbii Qarışımlar</h3>
-      <p><strong>Müalicəvi məcunlar və qarışımlar.</strong></p>
-      <a href="https://herbal-az.store/kudretnari.html" class="card-btn">Məhsulu gör</a>
-    </div>
-        <div class="card">
-      <img src="images/sular.jpg" alt="Product 1">
-      <h3>Bitki suları</h3>
-      <p><strong>Damcılatma yolu ilə çəkilib.</strong></p>
-      <a href="/ayarlar.html" class="card-btn">Məhsulu gör</a>
-    </div>
-    <div class="card">
-      <img src="images/sabun.jpg" alt="Product 2">
-      <h3>Təbii bitki sabunları</h3>
-      <p><strong>100% təbii sabunlar.</strong></p>
-      <a href="/ayarlar.html" class="card-btn">Məhsulu gör</a>
-    </div>
-    <div class="card">
-      <img src="images/sampun.jpg" alt="Product 3">
-      <h3>Təbii Şampunlar</h3>
-      <p><strong>Saç baxımı və tökülməsinə qarşı şampunlar.</strong></p>
-      <a href="/ayarlar.html" class="card-btn">Məhsulu gör</a>
-      </div>
-    <div class="card">
-      <img src="images/ginsengli1.jpg" alt="jenşenli qarışım arı südü">
-      <h3>Ginseng - Arı Südü - Propolis</h3>
-      <p><strong>Enerji - İmmunitet - Ümumi Bərpa</strong></p>
-      <a href="/ayarlar.html" class="card-btn">Məhsulu gör</a>
-    </div>
-    <div class="card">
-      <img src="images/ginsengli.jpg" alt="arı südü bal arı tozu propolis">
-      <h3>Arı südü - Polen - Bal - Jenşen</h3>
-      <p><strong>Fiziki və zehni yorğunluğa.</strong></p>
-      <a href="/ayarlar.html" class="card-btn">Məhsulu gör</a>
-    </div>
-    <div class="card">
-      <img src="images/krem.jpg" alt="Bitki kremləri təbii saf">
-      <h3>Bitki tərkibli kremlər</h3>
-      <p><strong>Bitkisəl müalicəvi əl - üz - bədən kremləri.</strong></p>
-      <a href="/ayarlar.html" class="card-btn">Məhsulu gör</a>
-    </div>
-        <div class="card">
-      <img src="images/enfoil.jpg" alt="Qarmarit qaymarit əleyhinə damcı">
-      <h3>Enfoil qaymarit əleyhinə - Sinuzit</h3>
-      <p><strong>Burun açıcı iltihab əleyhinə damcı.</strong></p>
-      <a href="/ayarlar.html" class="card-btn">Məhsulu gör</a>
-    </div>
-    <div class="card">
-      <img src="images/tala.jpg" alt="qarışqa yumurtası yağı tük əleyhinə">
-      <h3>Ecazkar yağlar</h3>
-      <p><strong>Müalicəvi təsirə malik təbii yağlar.</strong></p>
-      <a href="/ayarlar.html" class="card-btn">Məhsulu gör</a>
-    </div>
-       <div class="card">
-      <img src="images/caytikani.jpeg" alt="Çaytikanı yağı Oblepixa yağı облепиховое масло">
-      <h3>Çaytikanı Yağı - облепиховое масло</h3>
-      <p>Mədə xorasında və qastrittə kömək edir<strong>.</strong></p>
-      <a href="/ayarlar.html" class="card-btn">Məhsulu gör</a>
-    </div>
-      <div class="card">
-      <img src="images/ari-sutu.jpg" alt="arı südü tubik 10 ədəd">
-      <h3>Arı Südü</h3>
-      <p><strong>Arı südü hüceyrələrin enerji mübadiləsini dəstəkləyir.</strong></p>
-      <a href="/ayarlar.html" class="card-btn">Məhsulu gör</a>
-    </div>
-       <div class="card">
-      <img src="images/bamya.jpg" alt="Bamya toxumu Azərbaycanda Bakıda hardan ala bilərəm online satış">
-      <h1>Bamya toxumu</h1>
-      <p>Şəkərin qana sorulmasını ləngidir, diabetdə faydalı ola bilər<strong>.</strong></p>
-      <a href="/ayarlar.html" class="card-btn">Məhsulu gör</a>
-    </div>
-  </div>
-
-  <script>
-    // Slider JS
-    const slides = document.querySelector('.slides');
-    const slideCount = slides.children.length;
-    let index = 0;
-
-    document.getElementById('next').addEventListener('click', () => {
-      index = (index + 1) % slideCount;
-      slides.style.transform = `translateX(-${index * 100}%)`;
-    });
-    document.getElementById('prev').addEventListener('click', () => {
-      index = (index - 1 + slideCount) % slideCount;
-      slides.style.transform = `translateX(-${index * 100}%)`;
-    });
-
-    // Otomatik slider (opsiyonel)
-    setInterval(() => {
-      index = (index + 1) % slideCount;
-      slides.style.transform = `translateX(-${index * 100}%)`;
-    }, 5000);
-  </script>
-
-<div class="instagram-footer">
-  <a href="https://instagram.com/derman_bitkileri" target="_blank">
-    <img src="images/instaqram1.jpg" alt="Instagram">
-    Instagram
+    <div class="instagram-footer">
+  <a href="https://instagram.com/derman_bitkileri" target="_blank" rel="noopener">
+    <img src="/images/instaqram1.jpg" alt="Instagram">
+    <span>Instagram</span>
   </a>
 </div>
+  </article>
 
-
-<footer>
-  &copy; 2025 Şəfalı bitki məhsulları. Bütün hüquqlar qorunur.
-</footer>
+  <footer>
+    <p>&copy; 2025 Şəfalı bitki məhsulları. Bütün hüquqlar qorunur.</p>
+  </footer>
+</div>
 
 </body>
 </html>
