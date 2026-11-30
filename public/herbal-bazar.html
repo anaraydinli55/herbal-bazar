@@ -136,6 +136,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     color: #aeb8b2 !important;
   }
 </style>
+<style id="clickable-cards-css">
+.card { position: relative; }
+.card:has(.card-btn) { cursor: pointer; }
+.card .card-btn { position: static; }
+.card-btn::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+.card a:not(.card-btn), .card button { position: relative; z-index: 2; }
+</style>
 </head>
 <body>
 <header class="site-header">

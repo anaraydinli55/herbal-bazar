@@ -114,6 +114,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .card button:hover { background-color: #6f2a9f; }
   </style>
   <link rel="canonical" href="https://www.herbal-az.store/kudretnari.html">
+<style id="clickable-cards-css">
+.card { position: relative; }
+.card:has(.card-btn) { cursor: pointer; }
+.card .card-btn { position: static; }
+.card-btn::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+.card a:not(.card-btn), .card button { position: relative; z-index: 2; }
+</style>
 </head>
 <body>
 

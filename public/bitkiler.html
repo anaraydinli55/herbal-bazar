@@ -186,6 +186,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "description": "50-dən çox 100% təbii şəfalı bitki məhsulu stokda var (8–40 AZN). Bakı və bütün Azərbaycana çatdırılma, WhatsApp ilə sürətli sifariş – Herbal Bazar."
 }
   </script>
+<style id="clickable-cards-css">
+.card { position: relative; }
+.card:has(.card-btn) { cursor: pointer; }
+.card .card-btn { position: static; }
+.card-btn::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+.card a:not(.card-btn), .card button { position: relative; z-index: 2; }
+</style>
 </head>
 <body>
 <header class="site-header">
