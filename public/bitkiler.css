@@ -705,3 +705,7 @@ body.plant-page footer {
   .site-logo { font-size: 14.5px; }
   .header-contact a { font-size: 11px; padding: 5px 8px; }
 }
+
+.contact-tel{display:inline-flex;align-items:center;gap:6px}
+.contact-tel-icon{width:16px;height:16px;display:block;flex-shrink:0}
+@media (max-width:768px){.contact-tel-icon{width:14px;height:14px}}
