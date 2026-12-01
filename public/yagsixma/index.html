@@ -12,8 +12,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Soyuq Sıxma Yağlar – Qarazirə və Çaytikanı Yağı | Herbal Bazar</title>
-  <meta name="description" content="100% orqanik soyuq sıxma qarazirə yağı (250 ml – 30 AZN, 1 lt – 100 AZN) və çaytikanı yağı (30–65 AZN). Stokda var, ölkədaxili çatdırılma.">
+  <title>Soyuq Sıxma Yağlar – Qarazirə, Çaytikanı və Balqabaq Çəyirdəyi Yağı | Herbal Bazar</title>
+  <meta name="description" content="100% orqanik soyuq sıxma qarazirə yağı (30–100 AZN), çaytikanı yağı (30–190 AZN) və balqabaq çəyirdəyi yağı (250 ml – 40 AZN). Stokda var, ölkədaxili çatdırılma.">
 
   <link rel="icon" href="/favicon.ico?v=2" sizes="any">
   <link rel="icon" type="image/png" href="/favicon.png?v=2">
@@ -406,6 +406,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       padding: 18px 10px;
       font-size: 14px;
     }
+
+    .oil-card.pumpkin {
+      border-color: rgba(46, 204, 113, 0.35) !important;
+    }
+    .oil-card.pumpkin .oil-title { color: #6ee7b7 !important; }
+    .oil-card.pumpkin .oil-quote { border-left-color: #2ecc71; }
+    .oil-card.pumpkin .price-item { background: #121d17; border-color: #254634; }
+    .oil-card.pumpkin .oil-details h2,
+    .oil-card.pumpkin .extra-gallery-title { color: #6ee7b7; border-bottom-color: #1f3d2e; }
+    .oil-card.pumpkin .gallery-btn:hover { background: rgba(46, 204, 113, 0.85); }
+    .oil-card.pumpkin .thumb-strip img.active,
+    .oil-card.pumpkin .thumb-strip img:hover { border-color: #2ecc71; }
+    .oil-card.pumpkin .seabuck-photo-grid img { border-color: rgba(46, 204, 113, 0.35); }
   </style>
 <style id="emerald-theme">
   body {
@@ -437,8 +450,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta property="og:locale" content="az_AZ">
   <meta property="og:site_name" content="Herbal Bazar">
   <meta property="og:url" content="https://www.herbal-az.store/yagsixma">
-  <meta property="og:title" content="Soyuq Sıxma Yağlar – Qarazirə və Çaytikanı Yağı | Herbal Bazar">
-  <meta property="og:description" content="100% orqanik soyuq sıxma qarazirə yağı (250 ml – 30 AZN, 1 lt – 100 AZN) və çaytikanı yağı (30–65 AZN). Stokda var, ölkədaxili çatdırılma.">
+  <meta property="og:title" content="Soyuq Sıxma Yağlar – Qarazirə, Çaytikanı və Balqabaq Çəyirdəyi Yağı | Herbal Bazar">
+  <meta property="og:description" content="100% orqanik soyuq sıxma qarazirə yağı (30–100 AZN), çaytikanı yağı (30–190 AZN) və balqabaq çəyirdəyi yağı (250 ml – 40 AZN). Stokda var, ölkədaxili çatdırılma.">
   <meta property="og:image" content="https://www.herbal-az.store/favicon.png">
   <script type="application/ld+json">
 {
@@ -479,6 +492,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "@type": "Offer",
       "name": "Çaytikanı Yağı (250 ml)",
       "price": "65.00",
+      "priceCurrency": "AZN",
+      "availability": "https://schema.org/InStock"
+    },
+    {
+      "@type": "Offer",
+      "name": "Balqabaq Çəyirdəyi Yağı (250 ml)",
+      "price": "40.00",
       "priceCurrency": "AZN",
       "availability": "https://schema.org/InStock"
     }
@@ -742,6 +762,110 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </div>
   </article>
 
+
+  <!-- 3. KART: BALQABAQ ÇƏYİRDƏYİ YAĞI -->
+  <article class="oil-card pumpkin">
+    <div class="oil-media">
+      <button type="button" class="gallery-btn prev" onclick="stepBalqabaq(-1)" aria-label="Əvvəlki şəkil">❮</button>
+      <img id="balqabaq-main" src="/images/balaqabaq.ceyirdeyi.yagi1.webp" alt="Balqabaq çəyirdəyi yağı (Cucurbita pepo) 100% orqanik soyuq pres">
+      <button type="button" class="gallery-btn next" onclick="stepBalqabaq(1)" aria-label="Növbəti şəkil">❯</button>
+    </div>
+
+    <div class="thumb-strip" id="balqabaq-thumbs">
+      <img src="/images/balaqabaq.ceyirdeyi.yagi1.webp" alt="Balqabaq çəyirdəyi yağı 1" class="active" onclick="setBalqabaq(0)">
+      <img src="/images/balaqabaq.ceyirdeyi.yagi2.webp" alt="Balqabaq çəyirdəyi yağı 2" loading="lazy" onclick="setBalqabaq(1)">
+      <img src="/images/balaqabaq.ceyirdeyi.yagi3.webp" alt="Balqabaq çəyirdəyi yağı 3" loading="lazy" onclick="setBalqabaq(2)">
+      <img src="/images/balaqabaq.ceyirdeyi.yagi4.webp" alt="Balqabaq çəyirdəyi yağı 4" loading="lazy" onclick="setBalqabaq(3)">
+      <img src="/images/balaqabaq.ceyirdeyi.yagi5.webp" alt="Balqabaq çəyirdəyi yağı 5" loading="lazy" onclick="setBalqabaq(4)">
+      <img src="/images/balaqabaq.ceyirdeyi.yagi6.webp" alt="Balqabaq çəyirdəyi yağı 6" loading="lazy" onclick="setBalqabaq(5)">
+      <img src="/images/balaqabaq.ceyirdeyi.yagi7.webp" alt="Balqabaq çəyirdəyi yağı 7" loading="lazy" onclick="setBalqabaq(6)">
+      <img src="/images/balaqabaq.ceyirdeyi.yagi8.webp" alt="Balqabaq çəyirdəyi yağı 8" loading="lazy" onclick="setBalqabaq(7)">
+      <img src="/images/balaqabaq.ceyirdeyi.yagi9.webp" alt="Balqabaq çəyirdəyi yağı 9" loading="lazy" onclick="setBalqabaq(8)">
+    </div>
+
+    <h2 class="oil-title">Balqabaq Çəyirdəyi Yağı / 100% orqanik soyuq pres</h2>
+
+    <div class="oil-quote">
+      <p><strong>🎃 Sink, E vitamini və fitosterollarla zəngin təbii “yaşıl qızıl”</strong></p>
+      <p>İstilik verilmədən soyuq pres üsulu ilə sıxılmış balqabaq çəyirdəyi yağı xüsusilə prostat, sidik yolları, ürək-damar, saç və immunitet sağlamlığı üçün qiymətli təbii dəstəkdir.</p>
+    </div>
+
+    <div class="prices-title">Qiymətlər</div>
+    <div class="price-grid">
+      <div class="price-item"><span class="vol">250 ML</span><span class="val">40 AZN</span></div>
+    </div>
+
+    <div class="oil-details">
+      <h2>🎃 Balqabaq Çəyirdəyi Yağı – Ətraflı Faydaları</h2>
+      <p>
+        <strong>Balqabaq çəyirdəyi yağı (Cucurbita pepo)</strong> qovrulmamış təbii balqabaq tumlarından
+        soyuq sıxma üsulu ilə əldə olunur və tərkibindəki bütün aktiv vitamin və mineralları qoruyub saxlayır.
+      </p>
+
+      <h2>🧬 Zəngin tərkibi</h2>
+      <ul>
+        <li>Yüksək miqdarda təbii Sink (Zn) və Maqnezium</li>
+        <li>Omega-6 və Omega-9 yağ turşuları</li>
+        <li>Fitosterollar (beta-sitosterol) və skvalen</li>
+        <li>E vitamini (tokoferollar), A vitamini və karotinoidlər</li>
+        <li>Dəmir, selen və güclü antioksidantlar</li>
+      </ul>
+
+      <h2>🛡️ Prostat və sidik yolları sağlamlığı</h2>
+      <ul>
+        <li>Kişilərdə prostat vəzinin normal fəaliyyətini dəstəkləyə bilər</li>
+        <li>Sidik kisəsi və sidik yollarının rahatlamasına kömək edə bilər</li>
+        <li>Xüsusilə yaşla bağlı sidik narahatlıqlarında təbii dəstək kimi seçilir</li>
+      </ul>
+
+      <h2>❤️ Ürək, damar və qaraciyər</h2>
+      <ul>
+        <li>Fitosterollar sayəsində pis xolesterinin (LDL) balanslaşmasına kömək edə bilər</li>
+        <li>Damarların elastikliyini və normal qan təzyiqini dəstəkləyə bilər</li>
+        <li>Qaraciyər hüceyrələrini oksidləşdirici stressdən qorumağa töhfə verə bilər</li>
+      </ul>
+
+      <h2>🍽️ Həzm və immunitet dəstəyi</h2>
+      <ul>
+        <li>Bağırsaq hərəkətini yumşaq şəkildə tənzimləməyə kömək edə bilər</li>
+        <li>Xalq təbabətində bağırsaq təmizliyi və parazitlərə qarşı dəstək kimi istifadə olunur</li>
+        <li>Sink və E vitamini tərkibi ilə bədənin müdafiə gücünü artırır</li>
+      </ul>
+
+      <h2>💇‍♀️ Saç tökülməsi və dəri baxımı</h2>
+      <ul>
+        <li>Saç köklərini qidalandıraraq tökülmənin azalmasına dəstək ola bilər</li>
+        <li>Dərini nəmləndirir, quruluq və qabıqlanmanın azalmasına kömək edir</li>
+        <li>Həssas və problemli dəridə sakitləşdirici təsir göstərə bilər</li>
+      </ul>
+
+      <div class="extra-gallery-title">📸 Balqabaq Çəyirdəyi Yağı – Məhsul Görünüşləri</div>
+      <div class="seabuck-photo-grid">
+        <img src="/images/balaqabaq.ceyirdeyi.yagi2.webp" alt="Balqabaq çəyirdəyi yağı görünüş 2" loading="lazy" onclick="setBalqabaq(1); window.scrollTo({top: document.getElementById('balqabaq-main').getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth'})">
+        <img src="/images/balaqabaq.ceyirdeyi.yagi3.webp" alt="Balqabaq çəyirdəyi yağı görünüş 3" loading="lazy" onclick="setBalqabaq(2); window.scrollTo({top: document.getElementById('balqabaq-main').getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth'})">
+        <img src="/images/balaqabaq.ceyirdeyi.yagi6.webp" alt="Balqabaq çəyirdəyi yağı görünüş 6" loading="lazy" onclick="setBalqabaq(5); window.scrollTo({top: document.getElementById('balqabaq-main').getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth'})">
+        <img src="/images/balaqabaq.ceyirdeyi.yagi7.webp" alt="Balqabaq çəyirdəyi yağı görünüş 7" loading="lazy" onclick="setBalqabaq(6); window.scrollTo({top: document.getElementById('balqabaq-main').getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth'})">
+      </div>
+
+      <h2>🥄 İstifadə qaydası</h2>
+      <ul>
+        <li><strong>Daxilə:</strong> Gündə 1 çay və ya desert qaşığı (səhər acqarına və ya yeməkdən əvvəl)</li>
+        <li><strong>Qida ilə:</strong> Salatların və soyuq yeməklərin üzərinə əlavə edərək (qızdırılmamalıdır!)</li>
+        <li><strong>Xaricdən:</strong> Saç diblərinə və ya dəriyə yüngül masajla çəkilərək</li>
+      </ul>
+
+      <div class="caution-box">
+        <h2>⚠️ İstifadə zamanı diqqət</h2>
+        <ul>
+          <li>Qızartma və yüksək istilikdə bişirmə üçün istifadə etməyin</li>
+          <li>Öd kisəsi daşı və ya kəskin həzm narahatlığı olanlar həkimlə məsləhətləşməlidir</li>
+          <li>Hamilə və süd verən qadınlar üçün həkim məsləhəti tövsiyə olunur</li>
+          <li>Qaranlıq, sərin yerdə və ağzı kip bağlı saxlayın</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
 </main>
 
 <!-- NAV BUTTONLAR -->
@@ -782,6 +906,31 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   function stepCaytikani(dir) {
     setCaytikani(caytikaniIdx + dir);
   }
+
+  const balqabaqImages = [
+    "/images/balaqabaq.ceyirdeyi.yagi1.webp",
+    "/images/balaqabaq.ceyirdeyi.yagi2.webp",
+    "/images/balaqabaq.ceyirdeyi.yagi3.webp",
+    "/images/balaqabaq.ceyirdeyi.yagi4.webp",
+    "/images/balaqabaq.ceyirdeyi.yagi5.webp",
+    "/images/balaqabaq.ceyirdeyi.yagi6.webp",
+    "/images/balaqabaq.ceyirdeyi.yagi7.webp",
+    "/images/balaqabaq.ceyirdeyi.yagi8.webp",
+    "/images/balaqabaq.ceyirdeyi.yagi9.webp"
+  ];
+  let balqabaqIdx = 0;
+
+  function setBalqabaq(idx) {
+    balqabaqIdx = (idx + balqabaqImages.length) % balqabaqImages.length;
+    document.getElementById("balqabaq-main").src = balqabaqImages[balqabaqIdx];
+    const thumbs = document.querySelectorAll("#balqabaq-thumbs img");
+    thumbs.forEach((img, i) => img.classList.toggle("active", i === balqabaqIdx));
+  }
+
+  function stepBalqabaq(dir) {
+    setBalqabaq(balqabaqIdx + dir);
+  }
+
 </script>
 
 </body>
