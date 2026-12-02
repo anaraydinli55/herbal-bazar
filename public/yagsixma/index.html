@@ -109,6 +109,32 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       font-weight: 700;
       font-size: 14.5px;
     }
+    .price-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      width: 100%;
+      margin-bottom: 16px;
+    }
+    .price-item {
+      background: rgba(235, 215, 167, 0.08);
+      border: 1px solid rgba(235, 215, 167, 0.28);
+      border-radius: 10px;
+      padding: 8px 6px;
+      text-align: center;
+    }
+    .price-item .vol {
+      display: block;
+      font-size: 12px;
+      color: #cfd8d2;
+    }
+    .price-item .val {
+      display: block;
+      font-size: 15px;
+      font-weight: 700;
+      color: #f6ead0;
+      margin-top: 2px;
+    }
     .card .card-btn {
       position: static;
       display: block;
@@ -194,22 +220,32 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   <div class="oils-hub-grid">
     <article class="card">
-      <h2>🖤 Qarazirə Yağı</h2>
+      <h2><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-0.18em;flex-shrink:0;"><path d="M12 2.5C12 2.5 5.5 10.2 5.5 14.8C5.5 18.5 8.4 21.5 12 21.5C15.6 21.5 18.5 18.5 18.5 14.8C18.5 10.2 12 2.5 12 2.5Z" fill="#1b1626" stroke="#ebd7a7" stroke-width="1.6"/><path d="M9.3 15.2C9.3 17 10.4 18.2 12 18.4" stroke="#d4a017" stroke-width="1.5" stroke-linecap="round"/></svg> Qarazirə Yağı</h2>
       <div class="card-img-box">
         <img src="/images/yaglar.jpeg" alt="Qarazirə yağı 100% orqanik soyuq pres">
       </div>
       <p>Zəngin timoquinon və Omega 3-6-9 tərkibli; immunitet, həzm, oynaq və saç sağlamlığı üçün.</p>
-      <div class="card-price">100 ML – <span aria-label="1" style="display:inline-flex;align-items:baseline;"><svg viewBox="0 0 12 18" width="0.62em" height="0.92em" fill="currentColor" aria-hidden="true" style="display:inline-block;vertical-align:-0.08em;margin-right:1px;"><path d="M1.8 4.8L6 1.5h2v13h2.8v2H1.6v-2h4.1V4.0L1.8 6.8V4.8Z"/></svg></span> LT | 14 – 100 AZN</div>
+      <div class="price-grid">
+        <div class="price-item"><span class="vol">100 ML</span><span class="val">14 AZN</span></div>
+        <div class="price-item"><span class="vol">250 ML</span><span class="val">30 AZN</span></div>
+        <div class="price-item"><span class="vol">500 ML</span><span class="val">55 AZN</span></div>
+        <div class="price-item"><span class="vol"><span aria-label="1" style="display:inline-flex;align-items:baseline;"><svg viewBox="0 0 12 18" width="0.62em" height="0.92em" fill="currentColor" aria-hidden="true" style="display:inline-block;vertical-align:-0.08em;margin-right:1px;"><path d="M1.8 4.8L6 1.5h2v13h2.8v2H1.6v-2h4.1V4.0L1.8 6.8V4.8Z"/></svg></span> LT</span><span class="val">100 AZN</span></div>
+      </div>
       <a href="/qarazire-yagi/" class="card-btn">Ətraflı incələ</a>
     </article>
 
     <article class="card">
-      <h2>🧡 Çaytikanı Yağı</h2>
+      <h2><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="display:inline-block;vertical-align:-0.18em;flex-shrink:0;"><path d="M12 6C13.5 3.5 16.5 2.5 19 3.2C18.2 5.7 16 7.4 13.3 7.5" fill="#2ecc71"/><circle cx="9" cy="13.5" r="4.2" fill="#f39c12" stroke="#ffd180" stroke-width="1"/><circle cx="15.2" cy="14.2" r="4" fill="#e67e22" stroke="#ffd180" stroke-width="1"/><circle cx="12" cy="9.5" r="3.6" fill="#ffb347" stroke="#ffe0a3" stroke-width="1"/></svg> Çaytikanı Yağı</h2>
       <div class="card-img-box">
         <img src="/images/caytikani.jpeg" alt="Çaytikanı yağı 100% orqanik soyuq pres">
       </div>
       <p>Nadir Omega-7 və Beta-karotin tərkibli; mədə bərpası, immunitet, dəri və göz sağlamlığı üçün.</p>
-      <div class="card-price">100 ML – <span aria-label="1" style="display:inline-flex;align-items:baseline;"><svg viewBox="0 0 12 18" width="0.62em" height="0.92em" fill="currentColor" aria-hidden="true" style="display:inline-block;vertical-align:-0.08em;margin-right:1px;"><path d="M1.8 4.8L6 1.5h2v13h2.8v2H1.6v-2h4.1V4.0L1.8 6.8V4.8Z"/></svg></span> LT | 30 – 190 AZN</div>
+      <div class="price-grid">
+        <div class="price-item"><span class="vol">100 ML</span><span class="val">30 AZN</span></div>
+        <div class="price-item"><span class="vol">250 ML</span><span class="val">65 AZN</span></div>
+        <div class="price-item"><span class="vol">500 ML</span><span class="val">110 AZN</span></div>
+        <div class="price-item"><span class="vol"><span aria-label="1" style="display:inline-flex;align-items:baseline;"><svg viewBox="0 0 12 18" width="0.62em" height="0.92em" fill="currentColor" aria-hidden="true" style="display:inline-block;vertical-align:-0.08em;margin-right:1px;"><path d="M1.8 4.8L6 1.5h2v13h2.8v2H1.6v-2h4.1V4.0L1.8 6.8V4.8Z"/></svg></span> LT</span><span class="val">190 AZN</span></div>
+      </div>
       <a href="/caytikani-yagi/" class="card-btn">Ətraflı incələ</a>
     </article>
 
@@ -219,7 +255,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <img src="/images/balaqabaq.ceyirdeyi.yagi1.webp" alt="Balqabaq çəyirdəyi yağı 100% orqanik soyuq pres">
       </div>
       <p>Sink və fitosterollarla zəngin; prostat, sidik yolları, ürək-damar və saç tökülməsinə qarşı dəstək.</p>
-      <div class="card-price">100 ML – <span aria-label="1" style="display:inline-flex;align-items:baseline;"><svg viewBox="0 0 12 18" width="0.62em" height="0.92em" fill="currentColor" aria-hidden="true" style="display:inline-block;vertical-align:-0.08em;margin-right:1px;"><path d="M1.8 4.8L6 1.5h2v13h2.8v2H1.6v-2h4.1V4.0L1.8 6.8V4.8Z"/></svg></span> LT | 16 – 140 AZN</div>
+      <div class="price-grid">
+        <div class="price-item"><span class="vol">100 ML</span><span class="val">16 AZN</span></div>
+        <div class="price-item"><span class="vol">250 ML</span><span class="val">40 AZN</span></div>
+        <div class="price-item"><span class="vol">500 ML</span><span class="val">75 AZN</span></div>
+        <div class="price-item"><span class="vol"><span aria-label="1" style="display:inline-flex;align-items:baseline;"><svg viewBox="0 0 12 18" width="0.62em" height="0.92em" fill="currentColor" aria-hidden="true" style="display:inline-block;vertical-align:-0.08em;margin-right:1px;"><path d="M1.8 4.8L6 1.5h2v13h2.8v2H1.6v-2h4.1V4.0L1.8 6.8V4.8Z"/></svg></span> LT</span><span class="val">140 AZN</span></div>
+      </div>
       <a href="/balqabaq-ceyirdeyi-yagi/" class="card-btn">Ətraflı incələ</a>
     </article>
   </div>
