@@ -365,6 +365,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "priceCurrency": "AZN",
       "availability": "https://schema.org/InStock",
       "url": "https://www.herbal-az.store/bitki-sulari/#caksirkoku-suyu"
+    },
+    {
+      "@type": "Offer",
+      "name": "Hayıt Suyu (1 LT)",
+      "price": "40.00",
+      "priceCurrency": "AZN",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.herbal-az.store/bitki-sulari/#hayit-suyu"
     }
   ]
 }
@@ -403,6 +411,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <div class="water-pills">
     <a href="#enginar-suyu" class="water-pill">🌿 Enginar Suyu (1 LT – 40 AZN)</a>
     <a href="#caksirkoku-suyu" class="water-pill">🌱 Çakşırkökü Suyu (1 LT – 40 AZN)</a>
+    <a href="#hayit-suyu" class="water-pill">🌸 Hayıt Suyu (1 LT – 40 AZN)</a>
   </div>
 
   <main>
@@ -495,7 +504,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
         <h2>🥄 İstifadə Qaydası</h2>
         <ul>
-          <li><strong>Gündəlik istifadə:</strong> Yetkinlər üçün gündə 1–2 dəfə yeməkdən 20–30 dəqiqə əvvəl təxminən yarım stəkan enginar suyunu eyni miqdarda ilıq su ilə qarışdırıb içmək olar (və ya üzərindəki təlimata uyğun)</li>
+          <li><strong>Gündəlik istifadə:</strong> Yetkinlər üçün gündə 1–2 dəfə (yeməkdən 20–30 dəqiqə əvvəl) <strong>50 ml enginar suyuna 150 ml ilıq su</strong> qatıb qarışdıraraq içmək lazımdır</li>
           <li><strong>İstifadədən əvvəl:</strong> Şüşəni yüngülcə çalxalayın</li>
           <li><strong>Saxlama şəraiti:</strong> Günəş işığından uzaq, sərin yerdə; açıldıqdan sonra soyuducuda saxlayın</li>
         </ul>
@@ -616,7 +625,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
         <h2>🥄 İstifadə Qaydası</h2>
         <ul>
-          <li><strong>Gündəlik istifadə:</strong> Yetkinlər üçün gündə 1–2 dəfə (3 həftə müntəzəm kurs şəklində) təxminən yarım stəkan (~50 ml) çakşırkökü suyunu eyni miqdarda ilıq su ilə qarışdıraraq içmək olar; zövqə görə içinə <strong>bal</strong> (və ya az miqdarda şəkər) əlavə edilə bilər</li>
+          <li><strong>Gündəlik istifadə:</strong> Yetkinlər üçün gündə 1–2 dəfə (3 həftə müntəzəm kurs şəklində) <strong>50 ml çakşırkökü suyuna 150 ml ilıq su</strong> qatıb qarışdıraraq içmək lazımdır; zövqə görə içinə <strong>bal</strong> (və ya az miqdarda şəkər) əlavə edilə bilər</li>
           <li><strong>İstifadədən əvvəl:</strong> Şüşəni yaxşıca çalxalayın</li>
           <li><strong>Saxlama şəraiti:</strong> Qaranlıq və sərin yerdə; açıldıqdan sonra soyuducuda saxlayın</li>
         </ul>
@@ -627,6 +636,117 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             <li>Normal dozada istifadədə adətən yan təsir yaratmır, lakin <strong>həddindən artıq miqdarda istifadə etmək əsəbilik və depressiv əhval-ruhiyyə yarada bilər</strong></li>
             <li>Qan şəkəri onsuz da aşağı olan şəxslər həddindən artıq istifadə etməməlidir</li>
             <li>Qan durulducu dərman qəbul edənlər, yüksək təzyiq və ya ürək-damar problemi olanlar, həmçinin hamilə və süd verən qadınlar həkimlə məsləhətləşməlidir</li>
+            <li>Tibbi müalicəni əvəz etmir</li>
+          </ul>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- 3. MƏHSUL: HAYIT SUYU -->
+  <section class="product-layout water-section" id="hayit-suyu">
+    <!-- SOL SÜTUN: QALEREYA VƏ SİFARİŞ -->
+    <aside class="plant-media-card">
+      <h2 class="media-water-title">🌸 Hayıt Suyu</h2>
+      <div class="gallery-main">
+        <button type="button" class="gallery-btn prev" onclick="stepHayit(-1)" aria-label="Əvvəlki şəkil">❮</button>
+        <img id="hayit-main" src="/images/hayit-suyu1.webp" alt="Hayıt suyu 1 LT – 100% təbii bitki suyu">
+        <button type="button" class="gallery-btn next" onclick="stepHayit(1)" aria-label="Növbəti şəkil">❯</button>
+      </div>
+
+      <div class="thumb-strip" id="hayit-thumbs">
+        <img src="/images/hayit-suyu1.webp" alt="Hayıt suyu 1" class="active" onclick="setHayit(0)">
+        <img src="/images/hayit-suyu2.webp" alt="Hayıt suyu 2" loading="lazy" onclick="setHayit(1)">
+        <img src="/images/hayit-suyu3.webp" alt="Hayıt suyu 3" loading="lazy" onclick="setHayit(2)">
+        <img src="/images/hayit-suyu4.webp" alt="Hayıt suyu 4" loading="lazy" onclick="setHayit(3)">
+        <img src="/images/hayit-suyu5.webp" alt="Hayıt suyu 5" loading="lazy" onclick="setHayit(4)">
+        <img src="/images/hayit-suyu6.webp" alt="Hayıt suyu 6" loading="lazy" onclick="setHayit(5)">
+        <img src="/images/hayit-suyu7.webp" alt="Hayıt suyu 7" loading="lazy" onclick="setHayit(6)">
+        <img src="/images/hayit-suyu8.webp" alt="Hayıt suyu 8" loading="lazy" onclick="setHayit(7)">
+      </div>
+
+      <div class="plant-stock-badge">✅ Stokda var • 100% Təbii</div>
+      <div class="plant-price-badge">1 LT — 40 AZN</div>
+
+      <a href="https://wa.me/994705470947?text=Salam%21%20Hay%C4%B1t%20suyu%20%281%20LT%20-%2040%20AZN%29%20sifari%C5%9F%20etm%C9%99k%20ist%C9%99yir%C9%99m." target="_blank" rel="noopener" class="wa-order-btn">
+        <svg width="20" height="20" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="#fff" d="M16 2C8.27 2 2 8.27 2 16c0 2.44.65 4.72 1.77 6.7L2 30l7.52-1.73A13.94 13.94 0 0 0 16 30c7.73 0 14-6.27 14-14S23.73 2 16 2Zm7.6 19.4c-.32.9-1.87 1.73-2.56 1.84-.66.1-1.5.14-2.42-.15a22.2 22.2 0 0 1-2.19-.81C13.1 21.1 10.9 18.5 10.7 18.24c-.2-.26-1.62-2.15-1.62-4.1 0-1.94 1.02-2.9 1.38-3.3.36-.4.79-.5 1.05-.5l.75.01c.24.01.57-.09.89.68l1.14 2.78c.1.23.05.5-.06.7l-.44.57-.43.44c-.14.14-.29.3-.12.59.17.28.76 1.25 1.63 2.02 1.12.99 2.07 1.3 2.36 1.44.29.14.46.12.63-.07l1.02-1.16c.19-.22.38-.15.63-.06l2.91 1.37c.27.13.45.2.52.3.07.1.07.6-.25 1.5Z"/></svg>
+        Sifariş et / Satın al (WhatsApp)
+      </a>
+
+      <div class="plant-buy-summary">
+        🚚 <strong>Çatdırılma:</strong> Bakı və bütün bölgələrə sürətli göndəriş.<br>
+        📞 <strong>Telefon:</strong> <a href="tel:+994705470947">070 547 09 47</a>
+      </div>
+    </aside>
+
+    <!-- SAĞ SÜTUN: MƏLUMAT VƏ FAYDALAR -->
+    <article class="plant-info-card">
+      <div class="content">
+        <h1>🌸 Hayıt Suyu (Vitex agnus-castus) – 1 LT</h1>
+        <p>
+          <strong>Hayıt suyu</strong> (mübarək ağac toxumu / beşi bir yerdə otu kimi də tanınan <em>Vitex agnus-castus</em>)
+          xüsusilə hormonal balansın qorunması üçün həm qadınlar, həm də kişilər tərəfindən
+          ənənəvi təbabətdə geniş istifadə edilən dəyərli təbii bitki suyudur. Damcılatma
+          (buxar distillasiyası) üsulu ilə çəkildiyi üçün bitkinin təbii aktiv birləşmələrini
+          yumşaq və təmiz şəkildə saxlayır.
+        </p>
+
+        <div class="highlight-box">
+          <p><strong>💧 Təmiz damcılatma məhsulu:</strong> Tərkibində spirt, süni rəngləndirici, şəkər və konservant yoxdur — 100% təbii hayıt meyvələrindən əldə olunur.</p>
+        </div>
+
+        <h2>🧬 Aktiv Tərkibi</h2>
+        <ul>
+          <li><strong>Aqnuzid və aukubin:</strong> Hormon tənzimləyici dəstəyi ilə tanınan əsas iridoid qlikozidləri</li>
+          <li><strong>Kastikinin və flavonoidlər:</strong> Güclü bitki antioksidantları</li>
+          <li>Labdan diterpenləri və təbii efir yağı komponentləri</li>
+        </ul>
+
+        <h2>👩 Qadınlara Faydaları (Hormonal Balans və Tsikl)</h2>
+        <ul>
+          <li>Qadınlarda hipofiz vəzinin normal fəaliyyətinə və estrogen–progesteron balansının tənzimlənməsinə dəstək ola bilər</li>
+          <li>Aybaşı tsiklinin nizama düşməsinə və gecikmələrin tənzimlənməsinə kömək edə bilər</li>
+          <li>Aybaşı öncəsi sindrom (PMS) zamanı qarın ağrısı, əsəbilik, gərginlik, şişkinlik və sinə həssaslığının yüngülləşməsinə dəstək ola bilər</li>
+          <li>Menopauza dövründə istilik basması, gecə tərləməsi və əhval dəyişkənliyinin azalmasına kömək edə bilər</li>
+          <li>Polikistoz (PKOS) və hormonal səbəbli dəri səpkilərində (akne) xalq təbabətində əlavə dəstək kimi seçilir</li>
+        </ul>
+
+        <h2>👨 Kişilərə Faydaları</h2>
+        <ul>
+          <li>Kişilərdə yüksək prolaktin və stresslə bağlı hormonal disbalansın tarazlanmasına kömək edə bilər</li>
+          <li>Reproduktiv sağlamlığın, enerji balansının və bədən tonusunun qorunmasına dəstək ola bilər</li>
+          <li>Prostat nahiyəsində yaranan narahatlıqların yüngülləşməsində ənənəvi bitki dəstəyi kimi istifadə olunur</li>
+          <li>Sinir gərginliyini azaltmağa, stressə davamlılığı və yuxu keyfiyyətini yaxşılaşdırmağa kömək edə bilər</li>
+        </ul>
+
+        <h2>🌿 Ümumi Sağlamlıq və Rahatlıq</h2>
+        <ul>
+          <li>Təbii antioksidant təsiri ilə hüceyrələri oksidləşdirici stressdən qorumağa kömək edir</li>
+          <li>Mədə-bağırsaq spazmı və qaz narahatlığını yüngülləşdirə bilər</li>
+          <li>Dərinin daha sakit, təmiz və balanslı qalmasına dəstək ola bilər</li>
+        </ul>
+
+        <h2>📸 Hayıt Suyu – Məhsul Görünüşləri</h2>
+        <div class="photo-showcase">
+          <img src="/images/hayit-suyu2.webp" alt="Hayıt suyu qablaşdırma 2" loading="lazy" onclick="setHayit(1); document.getElementById('hayit-suyu').scrollIntoView({behavior:'smooth'})">
+          <img src="/images/hayit-suyu4.webp" alt="Hayıt suyu qablaşdırma 4" loading="lazy" onclick="setHayit(3); document.getElementById('hayit-suyu').scrollIntoView({behavior:'smooth'})">
+          <img src="/images/hayit-suyu6.webp" alt="Hayıt suyu qablaşdırma 6" loading="lazy" onclick="setHayit(5); document.getElementById('hayit-suyu').scrollIntoView({behavior:'smooth'})">
+          <img src="/images/hayit-suyu8.webp" alt="Hayıt suyu qablaşdırma 8" loading="lazy" onclick="setHayit(7); document.getElementById('hayit-suyu').scrollIntoView({behavior:'smooth'})">
+        </div>
+
+        <h2>🥄 İstifadə Qaydası</h2>
+        <ul>
+          <li><strong>Gündəlik istifadə:</strong> <strong>50 ml hayıt suyuna 150 ml ilıq su</strong> qatıb qarışdıraraq içmək lazımdır (adətən gündə 1–2 dəfə, yeməkdən 20–30 dəqiqə əvvəl)</li>
+          <li><strong>İstifadədən əvvəl:</strong> Şüşəni yaxşıca çalxalayın</li>
+          <li><strong>Saxlama şəraiti:</strong> Qaranlıq və sərin yerdə; açıldıqdan sonra soyuducuda saxlayın</li>
+        </ul>
+
+        <div class="caution-box">
+          <h2>⚠️ İstifadə Zamanı Diqqət</h2>
+          <ul>
+            <li>Hamiləlik və südvermə dövründə istifadə edilməməlidir</li>
+            <li>Hormon dərmanları (doğum nəzarət həbləri və ya hormon müalicəsi) və ya dopaminə təsir edən dərmanlar qəbul edənlər həkimlə məsləhətləşməlidir</li>
+            <li>Hormonlara həssas xəstəlikləri olan şəxslər həkim məsləhəti olmadan istifadə etməməlidir</li>
             <li>Tibbi müalicəni əvəz etmir</li>
           </ul>
         </div>
@@ -699,6 +819,30 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   function stepCaksir(dir) {
     setCaksir(caksirIdx + dir);
   }
+
+  const hayitImages = [
+    "/images/hayit-suyu1.webp",
+    "/images/hayit-suyu2.webp",
+    "/images/hayit-suyu3.webp",
+    "/images/hayit-suyu4.webp",
+    "/images/hayit-suyu5.webp",
+    "/images/hayit-suyu6.webp",
+    "/images/hayit-suyu7.webp",
+    "/images/hayit-suyu8.webp"
+  ];
+  let hayitIdx = 0;
+
+  function setHayit(idx) {
+    hayitIdx = (idx + hayitImages.length) % hayitImages.length;
+    document.getElementById("hayit-main").src = hayitImages[hayitIdx];
+    const thumbs = document.querySelectorAll("#hayit-thumbs img");
+    thumbs.forEach((img, i) => img.classList.toggle("active", i === hayitIdx));
+  }
+
+  function stepHayit(dir) {
+    setHayit(hayitIdx + dir);
+  }
+
 
 </script>
 
