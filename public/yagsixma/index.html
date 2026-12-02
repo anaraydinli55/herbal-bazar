@@ -14,445 +14,129 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Soyuq Sıxma Yağlar – Qarazirə, Çaytikanı və Balqabaq Çəyirdəyi Yağı | Herbal Bazar</title>
   <meta name="description" content="100% orqanik soyuq sıxma qarazirə yağı (14–100 AZN), çaytikanı yağı (30–190 AZN) və balqabaq çəyirdəyi yağı (16–140 AZN). Stokda var, ölkədaxili çatdırılma.">
-
+  <link rel="canonical" href="https://www.herbal-az.store/yagsixma">
   <link rel="icon" href="/favicon.ico?v=2" sizes="any">
   <link rel="icon" type="image/png" href="/favicon.png?v=2">
   <link rel="apple-touch-icon" href="/favicon.png?v=2">
-  <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/bitkiler.css">
+  <meta name="theme-color" content="#0b1410">
 
-  <style>
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      font-family: 'Architects Daughter', cursive;
-      background: radial-gradient(circle at top center, #183226 0%, #0d1813 48%, #08100c 100%);
-      background-color: #0b1410;
-      color: #eee;
-    }
-
-    .page-header {
-      text-align: center;
-      padding: 34px 20px 10px;
-    }
-
-    .page-header h1 {
-      margin: 0 0 10px;
-      color: #fff;
-      font-size: clamp(26px, 4vw, 38px);
-    }
-
-    .page-header p {
-      margin: 0 auto;
-      max-width: 680px;
-      color: #bbb;
-      font-size: 15px;
-      line-height: 1.5;
-    }
-
-    /* Yuxarı video bölməsi (hər iki kart eyni səviyyədən başlasın deyə) */
-    .video-showcase {
-      max-width: 820px;
-      margin: 24px auto 38px;
-      padding: 0 20px;
-    }
-
-    .video-box {
-      background: linear-gradient(145deg, #14241c, #0e1a14);
-      border: 1px solid rgba(155, 89, 182, 0.35);
-      border-radius: 18px;
-      padding: 16px;
-      text-align: center;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
-    }
-
-    .video-box .product-video {
-      width: 100%;
-      max-height: 360px;
-      object-fit: cover;
-      border-radius: 12px;
-      display: block;
-    }
-
-    .video-caption {
-      margin-top: 12px;
-      font-size: 16px;
-      color: #d7b2ec;
-    }
-
-    /* İki yağ kartı - tam bərabər hündürlük */
-    .oils-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 28px;
-      max-width: 1280px;
-      margin: 0 auto 50px;
-      padding: 0 20px;
-      align-items: stretch;
-    }
-
-    @media (max-width: 920px) {
-      .oils-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .oil-card {
-      background: linear-gradient(180deg, #13221b 0%, #0e1a14 100%);
-      border: 1px solid #24202b;
-      border-radius: 20px;
-      padding: 24px;
-      display: flex;
-      flex-direction: column;
-      height: 100%;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
-    }
-
-    .oil-card.seabuckthorn {
-      border-color: rgba(230, 126, 34, 0.35);
-    }
-
-    .oil-card.blackseed {
-      border-color: rgba(155, 89, 182, 0.35);
-    }
-
-    /* Kart üst vizual sahəsi */
-    .oil-media {
-      position: relative;
-      width: 100%;
-      height: 290px;
-      border-radius: 14px;
-      overflow: hidden;
-      background: #09090b;
-      border: 1px solid #26262e;
-    }
-
-    .oil-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: opacity 0.25s ease;
-    }
-
-    /* Çaytikanı interaktiv qalereya düymələri və miniatürləri */
-    .gallery-btn {
-      position: absolute;
-      top: 50%;
-      transform: translateY(-50%);
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      border: 1px solid rgba(255, 255, 255, 0.3);
-      background: rgba(0, 0, 0, 0.65);
-      color: #fff;
-      font-size: 16px;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      z-index: 2;
-    }
-
-    .gallery-btn:hover { background: rgba(230, 126, 34, 0.85); }
-    .gallery-btn.prev { left: 10px; }
-    .gallery-btn.next { right: 10px; }
-
-    .thumb-strip {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 8px;
-      margin-top: 10px;
-    }
-
-    .thumb-strip img {
-      width: 100%;
-      height: 54px;
-      object-fit: cover;
-      border-radius: 8px;
-      cursor: pointer;
-      opacity: 0.6;
-      border: 2px solid transparent;
-      transition: all 0.2s ease;
-    }
-
-    .thumb-strip img.active,
-    .thumb-strip img:hover {
-      opacity: 1;
-      border-color: #f39c12;
-    }
-
-    /* Qarazirə kartında başlıqların hizalanması üçün xüsusi zolaq */
-    .feature-strip {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-      margin-top: 10px;
-      min-height: 54px;
-    }
-
-    .feature-pill {
-      background: rgba(155, 89, 182, 0.12);
-      border: 1px solid rgba(155, 89, 182, 0.32);
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      font-size: 12px;
-      color: #dfb9f5;
-      padding: 6px;
-    }
-
-    .oil-title {
-      margin: 18px 0 8px;
-      font-size: 24px;
-      text-align: center;
-      color: #fff;
-    }
-
-    .oil-card.blackseed .oil-title { color: #d39ef2; }
-    .oil-card.seabuckthorn .oil-title { color: #ffb36b; }
-
-    .oil-quote {
-      background: rgba(255, 255, 255, 0.04);
-      border-left: 3px solid #9b59b6;
-      border-radius: 8px;
-      padding: 12px 14px;
-      margin: 22px 0 18px;
-      font-size: 14px;
-      color: #ddd;
-      line-height: 1.5;
-    }
-
-    .oil-card.seabuckthorn .oil-quote {
-      border-left-color: #f39c12;
-    }
-
-    .oil-quote p { margin: 4px 0; }
-
-    /* Qiymətlər bölməsi */
-    .prices-title {
-      text-align: center;
-      font-size: 18px;
-      margin: 6px 0 10px;
-      color: #fff;
-    }
-
-    .price-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
-      gap: 10px;
-      margin-bottom: 22px;
-    }
-
-    .price-item {
-      background: #1a1720;
-      border: 1px solid #2f293a;
-      border-radius: 10px;
-      padding: 10px 8px;
-      text-align: center;
-    }
-
-    .oil-card.seabuckthorn .price-item {
-      background: #1d1712;
-      border-color: #3f2d1c;
-    }
-
-    .price-item .vol {
-      display: block;
-      font-size: 13px;
-      color: #bbb;
-    }
-
-    .price-item .val {
-      display: block;
-      font-size: 17px;
-      font-weight: 700;
-      color: #fff;
-      margin-top: 2px;
-    }
-
-    /* Məlumat və faydalar bölməsi */
-    .oil-details {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      text-align: left;
-    }
-
-    .oil-details h2 {
-      font-size: 17px;
-      margin: 18px 0 8px;
-      padding-bottom: 4px;
-      border-bottom: 1px solid #26232d;
-      color: #d39ef2;
-      text-align: left;
-    }
-
-    .oil-card.seabuckthorn .oil-details h2 {
-      color: #ffb36b;
-      border-bottom-color: #33261b;
-    }
-
-    .oil-details p {
-      font-size: 14px;
-      color: #ccc;
-      line-height: 1.55;
-      margin: 6px 0 10px;
-    }
-
-    .oil-details ul {
-      margin: 0 0 8px;
-      padding-left: 20px;
-      color: #ccc;
-      font-size: 14px;
-      line-height: 1.6;
-    }
-
-    /* Çaytikanı əlavə foto-şəbəkə */
-    .extra-gallery-title {
-      font-size: 17px;
-      margin: 22px 0 10px;
-      color: #ffb36b;
-      border-bottom: 1px solid #33261b;
-      padding-bottom: 4px;
-    }
-
-    .seabuck-photo-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-      margin: 22px 0 18px;
-    }
-
-    .seabuck-photo-grid img {
-      width: 100%;
-      height: 165px;
-      object-fit: cover;
-      border-radius: 12px;
-      border: 1px solid rgba(243, 156, 18, 0.35);
-      cursor: pointer;
-      transition: transform 0.2s ease;
-    }
-
-    .seabuck-photo-grid img:hover {
-      transform: scale(1.02);
-    }
-
-    .caution-box {
-      margin-top: auto;
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px dashed #333;
-      border-radius: 12px;
-      padding: 12px 16px;
-    }
-
-    .caution-box h2 {
-      margin-top: 0 !important;
-      border-bottom: none !important;
-      padding-bottom: 0 !important;
-    }
-
-    /* Alt naviqasiya və footer */
-    .nav-buttons {
-      display: flex;
-      justify-content: center;
-      gap: 14px;
-      flex-wrap: wrap;
-      padding: 10px 20px 24px;
-    }
-
-    .nav-buttons .btn {
-      background-color: #8e44ad;
-      color: #fff;
-      padding: 11px 22px;
-      border-radius: 10px;
-      text-decoration: none;
-      font-weight: bold;
-      transition: background 0.25s;
-    }
-
-    .nav-buttons .btn:hover { background-color: #6f2a9f; }
-
-    .instagram-footer {
-      text-align: center;
-      padding: 18px 0 10px;
-    }
-
-    .instagram-footer a {
-      color: #E1306C;
-      font-size: 18px;
-      font-weight: 700;
-      text-decoration: none;
-      display: inline-flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .instagram-footer img {
-      width: 52px;
-      height: 52px;
-      border-radius: 12px;
-    }
-
-    footer {
-      background-color: #070e0a;
-      border-top: 1px solid rgba(116, 198, 157, 0.16);
-      color: #aaa;
-      text-align: center;
-      padding: 18px 10px;
-      font-size: 14px;
-    }
-
-    .oil-card.pumpkin {
-      border-color: rgba(235, 215, 167, 0.22) !important;
-    }
-    .oil-card.pumpkin .oil-title { color: #ebd7a7 !important; }
-    .oil-card.pumpkin .oil-quote { border-left-color: #ebd7a7; }
-    .oil-card.pumpkin .price-item { background: #101c16; border-color: rgba(235, 215, 167, 0.22); }
-    .oil-card.pumpkin .oil-details h2,
-    .oil-card.pumpkin .extra-gallery-title { color: #ebd7a7; border-bottom-color: rgba(235, 215, 167, 0.22); }
-    .oil-card.pumpkin .gallery-btn:hover { background: rgba(235, 215, 167, 0.85); color: #0b1410; }
-    .oil-card.pumpkin .thumb-strip img.active,
-    .oil-card.pumpkin .thumb-strip img:hover { border-color: #ebd7a7; }
-    .oil-card.pumpkin .seabuck-photo-grid img { border-color: rgba(235, 215, 167, 0.28); }
-  </style>
-<style id="emerald-theme">
-  body {
-    background: radial-gradient(circle at top center, #183226 0%, #0d1813 48%, #08100c 100%) !important;
-    background-color: #0b1410 !important;
-    color: #edf2ee !important;
-  }
-  h1, h2 { color: #f4efe6 !important; }
-  .card, .hero-box, .section-card, .price-box, .video-box, .oil-card {
-    background: linear-gradient(180deg, #13221b 0%, #0e1a14 100%) !important;
-    border: 1px solid rgba(235, 215, 167, 0.18) !important;
-  }
-  .card h3, .oil-title { color: #ebd7a7 !important; }
-  .card p, .hero-box p { color: #cfd8d2 !important; }
-  .card-btn {
-    background-color: #2d6a4f !important;
-    color: #fff !important;
-    border: 1px solid rgba(235, 215, 167, 0.3) !important;
-  }
-  .card-btn:hover { background-color: #8e44ad !important; }
-  footer {
-    background-color: #070e0a !important;
-    border-top: 1px solid rgba(235, 215, 167, 0.14) !important;
-    color: #aeb8b2 !important;
-  }
-</style>
-  <link rel="canonical" href="https://www.herbal-az.store/yagsixma">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="az_AZ">
   <meta property="og:site_name" content="Herbal Bazar">
   <meta property="og:url" content="https://www.herbal-az.store/yagsixma">
   <meta property="og:title" content="Soyuq Sıxma Yağlar – Qarazirə, Çaytikanı və Balqabaq Çəyirdəyi Yağı | Herbal Bazar">
-  <meta property="og:description" content="100% orqanik soyuq sıxma qarazirə yağı (14–100 AZN), çaytikanı yağı (30–190 AZN) və balqabaq çəyirdəyi yağı (16–140 AZN). Stokda var, ölkədaxili çatdırılma.">
-  <meta property="og:image" content="https://www.herbal-az.store/favicon.png">
+  <meta property="og:description" content="100% orqanik soyuq sıxma qarazirə yağı (14–100 AZN), çaytikanı yağı (30–190 AZN) və balqabaq çəyirdəyi yağı (16–140 AZN).">
+  <meta property="og:image" content="https://www.herbal-az.store/images/yaglar.jpeg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/bitkiler.css">
+
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at top center, #183226 0%, #0d1813 48%, #08100c 100%);
+      background-color: #0b1410;
+      color: #edf2ee;
+      line-height: 1.6;
+    }
+    .hub-wrap { max-width: 1180px; margin: 0 auto; padding: 28px 18px 54px; }
+    .hub-title { font-family: 'Architects Daughter', cursive; text-align: center; font-size: clamp(26px, 4vw, 38px); color: #f4efe6; margin: 0 0 10px; }
+    .hub-sub { text-align: center; max-width: 680px; margin: 0 auto 24px; color: #c5d1ca; font-size: 15px; }
+    .video-showcase { max-width: 780px; margin: 0 auto 36px; }
+    .video-box {
+      background: linear-gradient(145deg, #14241c, #0e1a14);
+      border: 1px solid rgba(235, 215, 167, 0.22);
+      border-radius: 18px;
+      padding: 14px;
+      text-align: center;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    }
+    .video-box .product-video { width: 100%; max-height: 340px; object-fit: cover; border-radius: 12px; display: block; }
+    .video-caption { margin-top: 10px; font-size: 15px; color: #ebd7a7; }
+    .oils-hub-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      align-items: stretch;
+    }
+    @media (max-width: 920px) { .oils-hub-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 620px) { .oils-hub-grid { grid-template-columns: 1fr; } }
+    .card {
+      position: relative;
+      cursor: pointer;
+      background: linear-gradient(180deg, #13221b 0%, #0e1a14 100%) !important;
+      border: 1px solid rgba(235, 215, 167, 0.22) !important;
+      border-radius: 18px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      height: 100%;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.4);
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+    .card:hover { transform: translateY(-4px); border-color: rgba(235, 215, 167, 0.55) !important; }
+    .card h2 {
+      font-family: 'Architects Daughter', cursive;
+      font-size: 21px;
+      color: #ebd7a7 !important;
+      margin: 0 0 14px;
+    }
+    .card-img-box {
+      width: 100%;
+      height: 230px;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #08100c;
+      border: 1px solid rgba(235, 215, 167, 0.16);
+      margin-bottom: 14px;
+    }
+    .card-img-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .card p { font-size: 14.5px; color: #d6ded9; margin: 0 0 14px; flex-grow: 1; }
+    .card-price {
+      display: inline-block;
+      margin-bottom: 14px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: rgba(235, 215, 167, 0.12);
+      border: 1px dashed rgba(235, 215, 167, 0.45);
+      color: #f6ead0;
+      font-weight: 700;
+      font-size: 14.5px;
+    }
+    .card .card-btn {
+      position: static;
+      display: block;
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 10px;
+      background: #2d6a4f;
+      border: 1px solid rgba(235, 215, 167, 0.35);
+      color: #fff;
+      font-weight: 700;
+      font-size: 15px;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .card:hover .card-btn { background: #23533d; border-color: #ebd7a7; }
+    .card-btn::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+    .instagram-footer { text-align: center; padding: 30px 0 10px; }
+    .instagram-footer a { display: inline-flex; flex-direction: column; align-items: center; gap: 6px; color: #E1306C; font-weight: 700; font-size: 17px; text-decoration: none; }
+    .instagram-footer img { width: 54px; height: 54px; border-radius: 12px; }
+    footer { background-color: #070e0a; border-top: 1px solid rgba(235, 215, 167, 0.14); color: #aeb8b2; text-align: center; padding: 20px; font-size: 13.5px; }
+  </style>
+  <style id="wa-float-css">
+    .wa-float{position:fixed;bottom:24px;right:24px;z-index:950;width:54px;height:54px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 22px rgba(37,211,102,.42);transition:transform .2s ease,box-shadow .2s ease}
+    .wa-float:hover{transform:scale(1.08);box-shadow:0 10px 30px rgba(37,211,102,.58)}
+    .wa-float svg{width:28px;height:28px;display:block}
+    @media(max-width:768px){.wa-float{bottom:calc(16px + env(safe-area-inset-bottom,0px));right:16px;width:48px;height:48px}.wa-float svg{width:24px;height:24px}}
+  </style>
+
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -460,94 +144,22 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "name": "Soyuq Sıxma Təbii Yağlar",
   "url": "https://www.herbal-az.store/yagsixma",
   "itemListElement": [
-    {
-      "@type": "Offer",
-      "name": "Qarazirə Yağı (100 ml)",
-      "price": "14.00",
-      "priceCurrency": "AZN",
-      "availability": "https://schema.org/InStock"
-    },
-    {
-      "@type": "Offer",
-      "name": "Qarazirə Yağı (250 ml)",
-      "price": "30.00",
-      "priceCurrency": "AZN",
-      "availability": "https://schema.org/InStock"
-    },
-    {
-      "@type": "Offer",
-      "name": "Qarazirə Yağı (500 ml)",
-      "price": "55.00",
-      "priceCurrency": "AZN",
-      "availability": "https://schema.org/InStock"
-    },
-    {
-      "@type": "Offer",
-      "name": "Qarazirə Yağı (1 lt)",
-      "price": "100.00",
-      "priceCurrency": "AZN",
-      "availability": "https://schema.org/InStock"
-    },
-    {
-      "@type": "Offer",
-      "name": "Çaytikanı Yağı (100 ml)",
-      "price": "30.00",
-      "priceCurrency": "AZN",
-      "availability": "https://schema.org/InStock"
-    },
-    {
-      "@type": "Offer",
-      "name": "Çaytikanı Yağı (250 ml)",
-      "price": "65.00",
-      "priceCurrency": "AZN",
-      "availability": "https://schema.org/InStock"
-    },
-    {
-      "@type": "Offer",
-      "name": "Balqabaq Çəyirdəyi Yağı (100 ml)",
-      "price": "16.00",
-      "priceCurrency": "AZN",
-      "availability": "https://schema.org/InStock"
-    },
-    {
-      "@type": "Offer",
-      "name": "Balqabaq Çəyirdəyi Yağı (250 ml)",
-      "price": "40.00",
-      "priceCurrency": "AZN",
-      "availability": "https://schema.org/InStock"
-    },
-    {
-      "@type": "Offer",
-      "name": "Balqabaq Çəyirdəyi Yağı (500 ml)",
-      "price": "75.00",
-      "priceCurrency": "AZN",
-      "availability": "https://schema.org/InStock"
-    },
-    {
-      "@type": "Offer",
-      "name": "Balqabaq Çəyirdəyi Yağı (1 lt)",
-      "price": "140.00",
-      "priceCurrency": "AZN",
-      "availability": "https://schema.org/InStock"
-    }
+    { "@type": "Offer", "name": "Qarazirə Yağı (100 ml)", "price": "14.00", "priceCurrency": "AZN", "availability": "https://schema.org/InStock", "url": "https://www.herbal-az.store/qarazire-yagi/" },
+    { "@type": "Offer", "name": "Qarazirə Yağı (250 ml)", "price": "30.00", "priceCurrency": "AZN", "availability": "https://schema.org/InStock", "url": "https://www.herbal-az.store/qarazire-yagi/" },
+    { "@type": "Offer", "name": "Qarazirə Yağı (500 ml)", "price": "55.00", "priceCurrency": "AZN", "availability": "https://schema.org/InStock", "url": "https://www.herbal-az.store/qarazire-yagi/" },
+    { "@type": "Offer", "name": "Qarazirə Yağı (1 lt)", "price": "100.00", "priceCurrency": "AZN", "availability": "https://schema.org/InStock", "url": "https://www.herbal-az.store/qarazire-yagi/" },
+    { "@type": "Offer", "name": "Çaytikanı Yağı (100 ml)", "price": "30.00", "priceCurrency": "AZN", "availability": "https://schema.org/InStock", "url": "https://www.herbal-az.store/caytikani-yagi/" },
+    { "@type": "Offer", "name": "Çaytikanı Yağı (250 ml)", "price": "65.00", "priceCurrency": "AZN", "availability": "https://schema.org/InStock", "url": "https://www.herbal-az.store/caytikani-yagi/" },
+    { "@type": "Offer", "name": "Çaytikanı Yağı (500 ml)", "price": "110.00", "priceCurrency": "AZN", "availability": "https://schema.org/InStock", "url": "https://www.herbal-az.store/caytikani-yagi/" },
+    { "@type": "Offer", "name": "Çaytikanı Yağı (1 lt)", "price": "190.00", "priceCurrency": "AZN", "availability": "https://schema.org/InStock", "url": "https://www.herbal-az.store/caytikani-yagi/" },
+    { "@type": "Offer", "name": "Balqabaq Çəyirdəyi Yağı (100 ml)", "price": "16.00", "priceCurrency": "AZN", "availability": "https://schema.org/InStock", "url": "https://www.herbal-az.store/balqabaq-ceyirdeyi-yagi/" },
+    { "@type": "Offer", "name": "Balqabaq Çəyirdəyi Yağı (250 ml)", "price": "40.00", "priceCurrency": "AZN", "availability": "https://schema.org/InStock", "url": "https://www.herbal-az.store/balqabaq-ceyirdeyi-yagi/" },
+    { "@type": "Offer", "name": "Balqabaq Çəyirdəyi Yağı (500 ml)", "price": "75.00", "priceCurrency": "AZN", "availability": "https://schema.org/InStock", "url": "https://www.herbal-az.store/balqabaq-ceyirdeyi-yagi/" },
+    { "@type": "Offer", "name": "Balqabaq Çəyirdəyi Yağı (1 lt)", "price": "140.00", "priceCurrency": "AZN", "availability": "https://schema.org/InStock", "url": "https://www.herbal-az.store/balqabaq-ceyirdeyi-yagi/" }
   ]
 }
   </script>
-<style id="clickable-cards-css">
-.card { position: relative; }
-.card:has(.card-btn) { cursor: pointer; }
-.card .card-btn { position: static; }
-.card-btn::after { content: ""; position: absolute; inset: 0; z-index: 1; }
-.card a:not(.card-btn), .card button { position: relative; z-index: 2; }
-</style>
-<style id="wa-float-css">
-.wa-float{position:fixed;bottom:24px;right:24px;z-index:950;width:54px;height:54px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 22px rgba(37,211,102,.42);transition:transform .2s ease,box-shadow .2s ease}
-.wa-float:hover{transform:scale(1.08);box-shadow:0 10px 30px rgba(37,211,102,.58)}
-.wa-float svg{width:28px;height:28px;display:block}
-@media(max-width:768px){.wa-float{bottom:calc(16px + env(safe-area-inset-bottom,0px));right:16px;width:48px;height:48px}.wa-float svg{width:24px;height:24px}}
-</style>
 </head>
-
 <body>
 <header class="site-header">
   <div class="site-header-inner">
@@ -567,408 +179,62 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </div>
 </header>
 
-<header class="page-header">
-  <h1>🌿 Sağlamlığın təməli təbiətdir</h1>
-  <p>Soyuq sıxma (soyuq pres) üsulu ilə istilik vermədən əldə edilən 100% təbii və qatqısız bitki yağları</p>
-</header>
+<main class="hub-wrap">
+  <h1 class="hub-title">🌿 Soyuq Sıxma Təbii Yağlar</h1>
+  <p class="hub-sub">İstilik vermədən soyuq pres üsulu ilə çəkilmiş 100% orqanik və qatqısız bitki yağları. Ətraflı oxumaq və sifariş etmək üçün yağın üzərinə klikləyin.</p>
 
-<section class="video-showcase">
-  <div class="video-box">
-    <video class="product-video" autoplay muted loop playsinline>
-      <source src="/images/yagsixma.mp4" type="video/mp4">
-    </video>
-    <div class="video-caption">💧 Soyuq Yağ Sıxma Prosesi — Ətraflı məlumat aşağıda 👇</div>
+  <section class="video-showcase">
+    <div class="video-box">
+      <video class="product-video" autoplay muted loop playsinline>
+        <source src="/images/yagsixma.mp4" type="video/mp4">
+      </video>
+      <div class="video-caption">💧 Soyuq Yağ Sıxma Prosesi — 100% Təbii və Qatqısız</div>
+    </div>
+  </section>
+
+  <div class="oils-hub-grid">
+    <article class="card">
+      <h2>🖤 Qarazirə Yağı</h2>
+      <div class="card-img-box">
+        <img src="/images/yaglar.jpeg" alt="Qarazirə yağı 100% orqanik soyuq pres">
+      </div>
+      <p>Zəngin timoquinon və Omega 3-6-9 tərkibli; immunitet, həzm, oynaq və saç sağlamlığı üçün.</p>
+      <div class="card-price">100 ML – <span aria-label="1" style="display:inline-flex;align-items:baseline;"><svg viewBox="0 0 12 18" width="0.62em" height="0.92em" fill="currentColor" aria-hidden="true" style="display:inline-block;vertical-align:-0.08em;margin-right:1px;"><path d="M1.8 4.8L6 1.5h2v13h2.8v2H1.6v-2h4.1V4.0L1.8 6.8V4.8Z"/></svg></span> LT | 14 – 100 AZN</div>
+      <a href="/qarazire-yagi/" class="card-btn">Ətraflı incələ</a>
+    </article>
+
+    <article class="card">
+      <h2>🧡 Çaytikanı Yağı</h2>
+      <div class="card-img-box">
+        <img src="/images/caytikani.jpeg" alt="Çaytikanı yağı 100% orqanik soyuq pres">
+      </div>
+      <p>Nadir Omega-7 və Beta-karotin tərkibli; mədə bərpası, immunitet, dəri və göz sağlamlığı üçün.</p>
+      <div class="card-price">100 ML – <span aria-label="1" style="display:inline-flex;align-items:baseline;"><svg viewBox="0 0 12 18" width="0.62em" height="0.92em" fill="currentColor" aria-hidden="true" style="display:inline-block;vertical-align:-0.08em;margin-right:1px;"><path d="M1.8 4.8L6 1.5h2v13h2.8v2H1.6v-2h4.1V4.0L1.8 6.8V4.8Z"/></svg></span> LT | 30 – 190 AZN</div>
+      <a href="/caytikani-yagi/" class="card-btn">Ətraflı incələ</a>
+    </article>
+
+    <article class="card">
+      <h2>🎃 Balqabaq Çəyirdəyi Yağı</h2>
+      <div class="card-img-box">
+        <img src="/images/balaqabaq.ceyirdeyi.yagi1.webp" alt="Balqabaq çəyirdəyi yağı 100% orqanik soyuq pres">
+      </div>
+      <p>Sink və fitosterollarla zəngin; prostat, sidik yolları, ürək-damar və saç tökülməsinə qarşı dəstək.</p>
+      <div class="card-price">100 ML – <span aria-label="1" style="display:inline-flex;align-items:baseline;"><svg viewBox="0 0 12 18" width="0.62em" height="0.92em" fill="currentColor" aria-hidden="true" style="display:inline-block;vertical-align:-0.08em;margin-right:1px;"><path d="M1.8 4.8L6 1.5h2v13h2.8v2H1.6v-2h4.1V4.0L1.8 6.8V4.8Z"/></svg></span> LT | 16 – 140 AZN</div>
+      <a href="/balqabaq-ceyirdeyi-yagi/" class="card-btn">Ətraflı incələ</a>
+    </article>
   </div>
-</section>
 
-<main class="oils-grid">
-
-  <!-- 1. KART: QARAZİRƏ YAĞI -->
-  <article class="oil-card blackseed">
-    <div class="oil-media">
-      <img src="/images/yaglar.jpeg" alt="Qarazirə yağı (Nigella sativa) 100% orqanik soyuq pres">
-    </div>
-
-    <div class="feature-strip">
-      <div class="feature-pill">100% Soyuq Pres</div>
-      <div class="feature-pill">Zəngin Timoquinon</div>
-      <div class="feature-pill">Omega 3 • 6 • 9</div>
-    </div>
-
-    <h2 class="oil-title">Qarazirə Yağı / 100% orqanik soyuq pres</h2>
-
-    <div class="oil-quote">
-      <p><strong>🌿 Peyğəmbərimizin (s.ə.s) qara zirə haqqında sözləri:</strong></p>
-      <p>📖 Ən məşhur hədis:</p>
-      <p><strong>“Qara zirəni istifadə edin. Çünki onda ölümdən başqa hər dərdin dərmanı vardır.”</strong></p>
-      <p>— (Buxari, Tibb 7; Müslim, Səlam 88)</p>
-    </div>
-
-    <div class="prices-title">Qiymətlər</div>
-    <div class="price-grid">
-      <div class="price-item"><span class="vol">100 ML</span><span class="val">14 AZN</span></div>
-      <div class="price-item"><span class="vol">250 ML</span><span class="val">30 AZN</span></div>
-      <div class="price-item"><span class="vol">500 ML</span><span class="val">55 AZN</span></div>
-      <div class="price-item"><span class="vol"><span aria-label="1" style="display:inline-flex;align-items:baseline;"><svg viewBox="0 0 12 18" width="0.62em" height="0.92em" fill="currentColor" aria-hidden="true" style="display:inline-block;vertical-align:-0.08em;margin-right:1px;"><path d="M1.8 4.8L6 1.5h2v13h2.8v2H1.6v-2h4.1V4.0L1.8 6.8V4.8Z"/></svg></span> LT</span><span class="val">100 AZN</span></div>
-    </div>
-
-    <div class="oil-details">
-      <h2>🌿 Qarazirə Yağı – Ətraflı Faydaları</h2>
-      <p>
-        <strong>Qarazirə yağı (Nigella sativa)</strong> qədimdən “hər dərdin dərmanı” kimi tanınan,
-        zəngin biokimyəvi tərkibə malik təbii bitki yağıdır. Tərkibindəki timoquinon maddəsi
-        onun əsas müalicəvi gücünü təşkil edir.
-      </p>
-
-      <h2>🧬 Zəngin tərkibi</h2>
-      <ul>
-        <li>Timoquinon – güclü antioksidant və iltihabəleyhinə maddə</li>
-        <li>Omega-3, Omega-6 və Omega-9 yağ turşuları</li>
-        <li>E vitamini və beta-karotin</li>
-        <li>Fitosterollar</li>
-        <li>Sink, dəmir, kalsium, maqnezium</li>
-      </ul>
-
-      <h2>🛡️ İmmunitet sisteminə təsiri</h2>
-      <ul>
-        <li>Bədənin müdafiə mexanizmini gücləndirə bilər</li>
-        <li>Virus və bakteriyalara qarşı müqaviməti artıra bilər</li>
-        <li>Tez-tez xəstələnən şəxslər üçün dəstək rolunu oynayır</li>
-        <li>Antioksidant təsiri ilə hüceyrələri qoruyur</li>
-      </ul>
-
-      <h2>❤️ Ürək və damar sağlamlığı</h2>
-      <ul>
-        <li>Qan dövranını dəstəkləyə bilər</li>
-        <li>Pis xolesterinin (LDL) azalmasına kömək edə bilər</li>
-        <li>Damar elastikliyinin qorunmasına töhfə verə bilər</li>
-        <li>Təzyiqin tarazlanmasında dəstək ola bilər</li>
-      </ul>
-
-      <h2>🍽️ Həzm sisteminə faydaları</h2>
-      <ul>
-        <li>Mədə və bağırsaqların fəaliyyətini tənzimləyə bilər</li>
-        <li>Köp, qaz və şişkinliyi azalda bilər</li>
-        <li>Mədə turşusunun balanslanmasına kömək edə bilər</li>
-        <li>Qəbizlik zamanı bağırsaq hərəkətini stimullaşdıra bilər</li>
-      </ul>
-
-      <h2>🦠 İltihab və ağrılar</h2>
-      <ul>
-        <li>İltihabəleyhinə təsiri ilə oynaq ağrılarını azalda bilər</li>
-        <li>Əzələ ağrılarında masaj üçün istifadə olunur</li>
-        <li>Revmatik narahatlıqlarda dəstək məqsədilə tətbiq edilir</li>
-      </ul>
-
-      <h2>🧠 Sinir sistemi və stress</h2>
-      <ul>
-        <li>Rahatladıcı təsir göstərə bilər</li>
-        <li>Stress və gərginliyin azalmasına kömək edə bilər</li>
-        <li>Yuxu keyfiyyətinin yaxşılaşmasına töhfə verə bilər</li>
-      </ul>
-
-      <h2>💇‍♀️ Saç və dəri sağlamlığı</h2>
-      <ul>
-        <li>Saç köklərini möhkəmləndirə bilər</li>
-        <li>Saç tökülməsinin azalmasına kömək edə bilər</li>
-        <li>Kəpək və quruluğa qarşı istifadə olunur</li>
-        <li>Dəridə sızanaq, qızartı və qıcıqlanmanı azalda bilər</li>
-      </ul>
-
-      <h2>🥄 İstifadə qaydası</h2>
-      <ul>
-        <li><strong>Daxilə:</strong> Gündə 1 çay qaşığı (acqarına və ya yeməkdən sonra)</li>
-        <li><strong>Xaricdən:</strong> Saç dərisinə və ya dəriyə masaj edərək</li>
-        <li><strong>Qarışıq:</strong> Bal, qatıq və ya ilıq su ilə birlikdə</li>
-      </ul>
-
-      <div class="caution-box">
-        <h2>⚠️ İstifadə zamanı diqqət</h2>
-        <ul>
-          <li>Ölçüsüz istifadə tövsiyə olunmur</li>
-          <li>Hamilə və süd verən qadınlar üçün uyğun deyil</li>
-          <li>Xroniki xəstəliyi olanlar həkimlə məsləhətləşməlidir</li>
-          <li>Uşaqlar üçün dozaya diqqət edilməlidir</li>
-        </ul>
-      </div>
-    </div>
-  </article>
-
-  <!-- 2. KART: ÇAYTİKANI YAĞI -->
-  <article class="oil-card seabuckthorn">
-    <div class="oil-media">
-      <button type="button" class="gallery-btn prev" onclick="stepCaytikani(-1)" aria-label="Əvvəlki şəkil">❮</button>
-      <img id="caytikani-main" src="/images/caytikani.jpeg" alt="Çaytikanı yağı (Hippophae rhamnoides) 100% orqanik soyuq pres">
-      <button type="button" class="gallery-btn next" onclick="stepCaytikani(1)" aria-label="Növbəti şəkil">❯</button>
-    </div>
-
-    <div class="thumb-strip" id="caytikani-thumbs">
-      <img src="/images/caytikani.jpeg" alt="Çaytikanı yağı 1" class="active" onclick="setCaytikani(0)">
-      <img src="/images/caytikani-2.webp" alt="Çaytikanı yağı 2" onclick="setCaytikani(1)">
-      <img src="/images/caytikani-3.webp" alt="Çaytikanı yağı 3" onclick="setCaytikani(2)">
-      <img src="/images/caytikani-4.webp" alt="Çaytikanı yağı 4" onclick="setCaytikani(3)">
-      <img src="/images/caytikani-5.webp" alt="Çaytikanı yağı 5" onclick="setCaytikani(4)">
-    </div>
-
-    <h2 class="oil-title">Çaytikanı Yağı / 100% orqanik soyuq pres</h2>
-
-    <div class="oil-quote">
-      <p><strong>🧡 Təbiətin “qızıl mayesi” adlandırılan şəfalı yağ</strong></p>
-      <p>Nadir Omega-7 yağ turşusu, yüksək C və E vitamini tərkibi ilə həm daxili orqanlar, həm də dəri bərpası üçün əvəzolunmaz təbii dəstəkdir.</p>
-    </div>
-
-    <div class="prices-title">Qiymətlər</div>
-    <div class="price-grid">
-      <div class="price-item"><span class="vol">100 ML</span><span class="val">30 AZN</span></div>
-      <div class="price-item"><span class="vol">250 ML</span><span class="val">65 AZN</span></div>
-      <div class="price-item"><span class="vol">500 ML</span><span class="val">110 AZN</span></div>
-      <div class="price-item"><span class="vol"><span aria-label="1" style="display:inline-flex;align-items:baseline;"><svg viewBox="0 0 12 18" width="0.62em" height="0.92em" fill="currentColor" aria-hidden="true" style="display:inline-block;vertical-align:-0.08em;margin-right:1px;"><path d="M1.8 4.8L6 1.5h2v13h2.8v2H1.6v-2h4.1V4.0L1.8 6.8V4.8Z"/></svg></span> LT</span><span class="val">190 AZN</span></div>
-    </div>
-
-    <div class="oil-details">
-      <h2>🧡 Çaytikanı Yağı – Ətraflı Faydaları</h2>
-      <p>
-        <strong>Çaytikanı yağı (Sea Buckthorn)</strong> meyvələrindən soyuq sıxma üsulu ilə əldə olunan,
-        karotinoidlər və nadir yağ turşuları ilə zəngin təbii bitki yağıdır.
-      </p>
-
-      <h2>🧬 Zəngin tərkibi</h2>
-      <ul>
-        <li>Omega-7 (palmitoleik turşusu) – hüceyrə və selikli qişa bərpası üçün nadir yağ turşusu</li>
-        <li>Omega-3, Omega-6 və Omega-9 yağ turşuları</li>
-        <li>Yüksək miqdarda Beta-karotin (A vitamini mənbəyi)</li>
-        <li>C, E və K vitaminləri</li>
-        <li>Güclü antioksidantlar və fitosterollar</li>
-      </ul>
-
-      <h2>🍽️ Mədə və həzm sisteminə faydaları</h2>
-      <ul>
-        <li>Mədə və onikibarmaq bağırsağın selikli qişasını qorumağa dəstək ola bilər</li>
-        <li>Mədə yanması və narahatlıq hissinin azalmasına kömək edə bilər</li>
-        <li>Həzm prosesinin rahatlaşmasına töhfə verə bilər</li>
-      </ul>
-
-      <h2>🛡️ İmmunitet və enerji</h2>
-      <ul>
-        <li>Mövsümi xəstəliklərə qarşı bədənin müqavimətini gücləndirə bilər</li>
-        <li>Yüksək antioksidant tərkibi ilə hüceyrələri sərbəst radikallardan qoruyur</li>
-        <li>Yorğunluq və halsızlıq zamanı orqanizmə enerji dəstəyi verir</li>
-      </ul>
-
-      <h2>❤️ Ürək, damar və qaraciyər</h2>
-      <ul>
-        <li>Damar divarlarının elastikliyini qorumağa kömək edə bilər</li>
-        <li>Xolesterin balansının tənzimlənməsinə dəstək ola bilər</li>
-        <li>Qaraciyərin normal fəaliyyətini dəstəkləyən antioksidant təsirə malikdir</li>
-      </ul>
-
-      <h2>✨ Dəri, saç və göz sağlamlığı</h2>
-      <ul>
-        <li>Quru, çatlamış və həssas dərinin bərpasını sürətləndirə bilər</li>
-        <li>Dəridəki qızartı, günəş yanığı və kiçik zədələnmələrdə bərpaedici kimi istifadə olunur</li>
-        <li>Saçlara parlaqlıq və elastiklik verir, uclarının qırılmasının qarşısını almağa kömək edir</li>
-        <li>Beta-karotin tərkibi sayəsində göz sağlamlığını dəstəkləyir</li>
-      </ul>
-
-      <div class="seabuck-photo-grid">
-        <img src="/images/caytikani-2.webp" alt="Çaytikanı yağı qablaşdırma 1" loading="lazy" onclick="setCaytikani(1); window.scrollTo({top: document.getElementById('caytikani-main').getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth'})">
-        <img src="/images/caytikani-3.webp" alt="Çaytikanı yağı qablaşdırma 2" loading="lazy" onclick="setCaytikani(2); window.scrollTo({top: document.getElementById('caytikani-main').getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth'})">
-        <img src="/images/caytikani-4.webp" alt="Çaytikanı yağı meyvəsi və yağı" loading="lazy" onclick="setCaytikani(3); window.scrollTo({top: document.getElementById('caytikani-main').getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth'})">
-        <img src="/images/caytikani-5.webp" alt="100% təbii soyuq sıxma çaytikanı yağı" loading="lazy" onclick="setCaytikani(4); window.scrollTo({top: document.getElementById('caytikani-main').getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth'})">
-      </div>
-
-      <h2>🥄 İstifadə qaydası</h2>
-      <ul>
-        <li><strong>Daxilə:</strong> Gündə 1 çay qaşığı (yeməkdən 20-30 dəqiqə əvvəl və ya yeməklə birlikdə)</li>
-        <li><strong>Xaricdən:</strong> Dəriyə, dodaqlara və ya saç uclarına az miqdarda çəkilərək</li>
-        <li><strong>Qarışıq:</strong> İlıq su, bal və ya salatların üzərinə əlavə edilərək</li>
-      </ul>
-
-      <div class="caution-box">
-        <h2>⚠️ İstifadə zamanı diqqət</h2>
-        <ul>
-          <li>Kəskin öd kisəsi, pankreatit və qaraciyər xəstəlikləri zamanı həkimlə məsləhətləşin</li>
-          <li>Allergik reaksiya ehtimalına qarşı ilk dəfə kiçik miqdarda sınayın</li>
-          <li>Hamilə, süd verən qadınlar və uşaqlar üçün istifadədən əvvəl həkim məsləhəti tövsiyə olunur</li>
-          <li>Qaranlıq və sərin yerdə saxlayın</li>
-        </ul>
-      </div>
-    </div>
-  </article>
-
-
-  <!-- 3. KART: BALQABAQ ÇƏYİRDƏYİ YAĞI -->
-  <article class="oil-card pumpkin">
-    <h2 class="oil-title" style="margin: 0 0 16px;">Balqabaq Çəyirdəyi Yağı / 100% orqanik soyuq pres</h2>
-
-    <div class="oil-media">
-      <button type="button" class="gallery-btn prev" onclick="stepBalqabaq(-1)" aria-label="Əvvəlki şəkil">❮</button>
-      <img id="balqabaq-main" src="/images/balaqabaq.ceyirdeyi.yagi1.webp" alt="Balqabaq çəyirdəyi yağı (Cucurbita pepo) 100% orqanik soyuq pres">
-      <button type="button" class="gallery-btn next" onclick="stepBalqabaq(1)" aria-label="Növbəti şəkil">❯</button>
-    </div>
-
-    <div class="thumb-strip" id="balqabaq-thumbs">
-      <img src="/images/balaqabaq.ceyirdeyi.yagi1.webp" alt="Balqabaq çəyirdəyi yağı 1" class="active" onclick="setBalqabaq(0)">
-      <img src="/images/balaqabaq.ceyirdeyi.yagi2.webp" alt="Balqabaq çəyirdəyi yağı 2" loading="lazy" onclick="setBalqabaq(1)">
-      <img src="/images/balaqabaq.ceyirdeyi.yagi3.webp" alt="Balqabaq çəyirdəyi yağı 3" loading="lazy" onclick="setBalqabaq(2)">
-      <img src="/images/balaqabaq.ceyirdeyi.yagi4.webp" alt="Balqabaq çəyirdəyi yağı 4" loading="lazy" onclick="setBalqabaq(3)">
-      <img src="/images/balaqabaq.ceyirdeyi.yagi5.webp" alt="Balqabaq çəyirdəyi yağı 5" loading="lazy" onclick="setBalqabaq(4)">
-      <img src="/images/balaqabaq.ceyirdeyi.yagi6.webp" alt="Balqabaq çəyirdəyi yağı 6" loading="lazy" onclick="setBalqabaq(5)">
-      <img src="/images/balaqabaq.ceyirdeyi.yagi7.webp" alt="Balqabaq çəyirdəyi yağı 7" loading="lazy" onclick="setBalqabaq(6)">
-      <img src="/images/balaqabaq.ceyirdeyi.yagi8.webp" alt="Balqabaq çəyirdəyi yağı 8" loading="lazy" onclick="setBalqabaq(7)">
-      <img src="/images/balaqabaq.ceyirdeyi.yagi9.webp" alt="Balqabaq çəyirdəyi yağı 9" loading="lazy" onclick="setBalqabaq(8)">
-    </div>
-
-    <div class="oil-quote">
-      <p><strong>🎃 Sink, E vitamini və fitosterollarla zəngin təbii “yaşıl qızıl”</strong></p>
-      <p>İstilik verilmədən soyuq pres üsulu ilə sıxılmış balqabaq çəyirdəyi yağı xüsusilə prostat, sidik yolları, ürək-damar, saç və immunitet sağlamlığı üçün qiymətli təbii dəstəkdir.</p>
-    </div>
-
-    <div class="prices-title">Qiymətlər</div>
-    <div class="price-grid">
-      <div class="price-item"><span class="vol">100 ML</span><span class="val">16 AZN</span></div>
-      <div class="price-item"><span class="vol">250 ML</span><span class="val">40 AZN</span></div>
-      <div class="price-item"><span class="vol">500 ML</span><span class="val">75 AZN</span></div>
-      <div class="price-item"><span class="vol"><span aria-label="1" style="display:inline-flex;align-items:baseline;"><svg viewBox="0 0 12 18" width="0.62em" height="0.92em" fill="currentColor" aria-hidden="true" style="display:inline-block;vertical-align:-0.08em;margin-right:1px;"><path d="M1.8 4.8L6 1.5h2v13h2.8v2H1.6v-2h4.1V4.0L1.8 6.8V4.8Z"/></svg></span> LT</span><span class="val">140 AZN</span></div>
-    </div>
-
-    <div class="oil-details">
-      <h2>🎃 Balqabaq Çəyirdəyi Yağı – Ətraflı Faydaları</h2>
-      <p>
-        <strong>Balqabaq çəyirdəyi yağı (Cucurbita pepo)</strong> qovrulmamış təbii balqabaq tumlarından
-        soyuq sıxma üsulu ilə əldə olunur və tərkibindəki bütün aktiv vitamin və mineralları qoruyub saxlayır.
-      </p>
-
-      <h2>🧬 Zəngin tərkibi</h2>
-      <ul>
-        <li>Yüksək miqdarda təbii Sink (Zn) və Maqnezium</li>
-        <li>Omega-6 və Omega-9 yağ turşuları</li>
-        <li>Fitosterollar (beta-sitosterol) və skvalen</li>
-        <li>E vitamini (tokoferollar), A vitamini və karotinoidlər</li>
-        <li>Dəmir, selen və güclü antioksidantlar</li>
-      </ul>
-
-      <h2>🛡️ Prostat və sidik yolları sağlamlığı</h2>
-      <ul>
-        <li>Kişilərdə prostat vəzinin normal fəaliyyətini dəstəkləyə bilər</li>
-        <li>Sidik kisəsi və sidik yollarının rahatlamasına kömək edə bilər</li>
-        <li>Xüsusilə yaşla bağlı sidik narahatlıqlarında təbii dəstək kimi seçilir</li>
-      </ul>
-
-      <h2>❤️ Ürək, damar və qaraciyər</h2>
-      <ul>
-        <li>Fitosterollar sayəsində pis xolesterinin (LDL) balanslaşmasına kömək edə bilər</li>
-        <li>Damarların elastikliyini və normal qan təzyiqini dəstəkləyə bilər</li>
-        <li>Qaraciyər hüceyrələrini oksidləşdirici stressdən qorumağa töhfə verə bilər</li>
-      </ul>
-
-      <h2>🍽️ Həzm və immunitet dəstəyi</h2>
-      <ul>
-        <li>Bağırsaq hərəkətini yumşaq şəkildə tənzimləməyə kömək edə bilər</li>
-        <li>Xalq təbabətində bağırsaq təmizliyi və parazitlərə qarşı dəstək kimi istifadə olunur</li>
-        <li>Sink və E vitamini tərkibi ilə bədənin müdafiə gücünü artırır</li>
-      </ul>
-
-      <h2>💇‍♀️ Saç tökülməsi və dəri baxımı</h2>
-      <ul>
-        <li>Saç köklərini qidalandıraraq tökülmənin azalmasına dəstək ola bilər</li>
-        <li>Dərini nəmləndirir, quruluq və qabıqlanmanın azalmasına kömək edir</li>
-        <li>Həssas və problemli dəridə sakitləşdirici təsir göstərə bilər</li>
-      </ul>
-
-      <div class="seabuck-photo-grid">
-        <img src="/images/balaqabaq.ceyirdeyi.yagi2.webp" alt="Balqabaq çəyirdəyi yağı görünüş 2" loading="lazy" onclick="setBalqabaq(1); window.scrollTo({top: document.getElementById('balqabaq-main').getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth'})">
-        <img src="/images/balaqabaq.ceyirdeyi.yagi3.webp" alt="Balqabaq çəyirdəyi yağı görünüş 3" loading="lazy" onclick="setBalqabaq(2); window.scrollTo({top: document.getElementById('balqabaq-main').getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth'})">
-        <img src="/images/balaqabaq.ceyirdeyi.yagi6.webp" alt="Balqabaq çəyirdəyi yağı görünüş 6" loading="lazy" onclick="setBalqabaq(5); window.scrollTo({top: document.getElementById('balqabaq-main').getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth'})">
-        <img src="/images/balaqabaq.ceyirdeyi.yagi7.webp" alt="Balqabaq çəyirdəyi yağı görünüş 7" loading="lazy" onclick="setBalqabaq(6); window.scrollTo({top: document.getElementById('balqabaq-main').getBoundingClientRect().top + window.scrollY - 80, behavior: 'smooth'})">
-      </div>
-
-      <h2>🥄 İstifadə qaydası</h2>
-      <ul>
-        <li><strong>Daxilə:</strong> Gündə 1 çay və ya desert qaşığı (səhər acqarına və ya yeməkdən əvvəl)</li>
-        <li><strong>Qida ilə:</strong> Salatların və soyuq yeməklərin üzərinə əlavə edərək (qızdırılmamalıdır!)</li>
-        <li><strong>Xaricdən:</strong> Saç diblərinə və ya dəriyə yüngül masajla çəkilərək</li>
-      </ul>
-
-      <div class="caution-box">
-        <h2>⚠️ İstifadə zamanı diqqət</h2>
-        <ul>
-          <li>Qızartma və yüksək istilikdə bişirmə üçün istifadə etməyin</li>
-          <li>Öd kisəsi daşı və ya kəskin həzm narahatlığı olanlar həkimlə məsləhətləşməlidir</li>
-          <li>Hamilə və süd verən qadınlar üçün həkim məsləhəti tövsiyə olunur</li>
-          <li>Qaranlıq, sərin yerdə və ağzı kip bağlı saxlayın</li>
-        </ul>
-      </div>
-    </div>
-  </article>
-
+  <div class="instagram-footer">
+    <a href="https://instagram.com/derman_bitkileri" target="_blank" rel="noopener">
+      <img src="/images/instaqram1.jpg" alt="Instagram">
+      <span>Instagram</span>
+    </a>
+  </div>
 </main>
 
-<!-- NAV BUTTONLAR -->
-<div class="nav-buttons">
-  <a href="/bitkiler.html" class="btn">⇦ Bitkilər</a>
-  <a href="/" class="btn">🏠 Ana səhifə</a>
-</div>
-
-<!-- INSTAGRAM -->
-<div class="instagram-footer">
-  <a href="https://instagram.com/derman_bitkileri" target="_blank" rel="noopener">
-    <img src="/images/instaqram1.jpg" alt="Instagram">
-    Instagram
-  </a>
-</div>
-
 <footer>
-  &copy; 2025 Şəfalı bitki məhsulları. Bütün hüquqlar qorunur.
+  <p>&copy; 2026 Herbal Bazar. Bütün hüquqlar qorunur.</p>
 </footer>
-
-<script>
-  const caytikaniImages = [
-    "/images/caytikani.jpeg",
-    "/images/caytikani-2.webp",
-    "/images/caytikani-3.webp",
-    "/images/caytikani-4.webp",
-    "/images/caytikani-5.webp"
-  ];
-  let caytikaniIdx = 0;
-
-  function setCaytikani(idx) {
-    caytikaniIdx = (idx + caytikaniImages.length) % caytikaniImages.length;
-    document.getElementById("caytikani-main").src = caytikaniImages[caytikaniIdx];
-    const thumbs = document.querySelectorAll("#caytikani-thumbs img");
-    thumbs.forEach((img, i) => img.classList.toggle("active", i === caytikaniIdx));
-  }
-
-  function stepCaytikani(dir) {
-    setCaytikani(caytikaniIdx + dir);
-  }
-
-  const balqabaqImages = [
-    "/images/balaqabaq.ceyirdeyi.yagi1.webp",
-    "/images/balaqabaq.ceyirdeyi.yagi2.webp",
-    "/images/balaqabaq.ceyirdeyi.yagi3.webp",
-    "/images/balaqabaq.ceyirdeyi.yagi4.webp",
-    "/images/balaqabaq.ceyirdeyi.yagi5.webp",
-    "/images/balaqabaq.ceyirdeyi.yagi6.webp",
-    "/images/balaqabaq.ceyirdeyi.yagi7.webp",
-    "/images/balaqabaq.ceyirdeyi.yagi8.webp",
-    "/images/balaqabaq.ceyirdeyi.yagi9.webp"
-  ];
-  let balqabaqIdx = 0;
-
-  function setBalqabaq(idx) {
-    balqabaqIdx = (idx + balqabaqImages.length) % balqabaqImages.length;
-    document.getElementById("balqabaq-main").src = balqabaqImages[balqabaqIdx];
-    const thumbs = document.querySelectorAll("#balqabaq-thumbs img");
-    thumbs.forEach((img, i) => img.classList.toggle("active", i === balqabaqIdx));
-  }
-
-  function stepBalqabaq(dir) {
-    setBalqabaq(balqabaqIdx + dir);
-  }
-
-</script>
-
 <a class="wa-float" href="https://wa.me/994705470947?text=Salam!%20Bitki%20m%C9%99hsullar%C4%B1%20haqq%C4%B1nda%20m%C9%99lumat%20almaq%20ist%C9%99yir%C9%99m" target="_blank" rel="noopener" aria-label="WhatsApp ilə əlaqə">
   <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="#fff" d="M16 2C8.27 2 2 8.27 2 16c0 2.44.65 4.72 1.77 6.7L2 30l7.52-1.73A13.94 13.94 0 0 0 16 30c7.73 0 14-6.27 14-14S23.73 2 16 2Zm7.6 19.4c-.32.9-1.87 1.73-2.56 1.84-.66.1-1.5.14-2.42-.15a22.2 22.2 0 0 1-2.19-.81C13.1 21.1 10.9 18.5 10.7 18.24c-.2-.26-1.62-2.15-1.62-4.1 0-1.94 1.02-2.9 1.38-3.3.36-.4.79-.5 1.05-.5l.75.01c.24.01.57-.09.89.68l1.14 2.78c.1.23.05.5-.06.7l-.44.57-.43.44c-.14.14-.29.3-.12.59.17.28.76 1.25 1.63 2.02 1.12.99 2.07 1.3 2.36 1.44.29.14.46.12.63-.07l1.02-1.16c.19-.22.38-.15.63-.06l2.91 1.37c.27.13.45.2.52.3.07.1.07.6-.25 1.5Z"/></svg>
 </a>
