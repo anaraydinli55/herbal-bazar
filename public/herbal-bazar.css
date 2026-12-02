@@ -400,14 +400,33 @@ footer {
 }
 
 /* ================== MOBİL HEADER YIĞCAM DÜZÜLÜŞ ================== */
+.contact-tel {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.contact-tel-icon {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  flex-shrink: 0;
+}
+.header-contact a {
+  font-size: 14.5px;
+  font-weight: 800;
+  padding: 9px 15px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
 @media (max-width: 768px) {
-  .site-header { padding: 7px 10px !important; }
+  .site-header { padding: 8px 10px !important; }
   .site-header-inner { gap: 6px 8px; }
-  .site-logo { order: 1; font-size: 15px; }
+  .site-logo { order: 1; font-size: 14.5px; }
   .header-contact { order: 2; margin-left: auto !important; gap: 5px; flex-wrap: nowrap; }
-  .header-contact a { font-size: 11px; padding: 5px 8px; gap: 4px; }
-  .contact-wa-icon { width: 14px; height: 14px; }
-  .contact-tel-icon { width: 13px !important; height: 13px !important; }
+  .header-contact a { font-size: 12px; font-weight: 800; padding: 6px 10px; gap: 5px; }
+  .contact-wa-icon { width: 15px; height: 15px; }
+  .contact-tel-icon { width: 14px !important; height: 14px !important; }
   .site-nav {
     order: 3;
     width: 100%;
@@ -421,16 +440,10 @@ footer {
   .site-nav::-webkit-scrollbar { display: none; }
   .site-nav a { white-space: nowrap; font-size: 13px; padding: 5px 9px; flex-shrink: 0; }
 }
-@media (max-width: 480px) {
+@media (max-width: 420px) {
   .site-logo { font-size: 13.5px; }
   .header-contact { gap: 4px; }
-  .header-contact a { font-size: 10.5px; padding: 4px 7px; gap: 4px; }
-  .contact-wa-icon { width: 13px; height: 13px; }
-  .contact-tel-icon { width: 12px !important; height: 12px !important; }
+  .header-contact a { font-size: 11.5px; font-weight: 800; padding: 5px 8px; gap: 4px; }
+  .contact-wa-icon { width: 14px; height: 14px; }
+  .contact-tel-icon { width: 13px !important; height: 13px !important; }
 }
-  .header-contact a { font-size: 11px; padding: 5px 8px; }
-}
-
-.contact-tel{display:inline-flex;align-items:center;gap:6px}
-.contact-tel-icon{width:16px;height:16px;display:block;flex-shrink:0}
-@media (max-width:768px){.contact-tel-icon{width:14px;height:14px}}
