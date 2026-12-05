@@ -57,6 +57,29 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .plant-media-card { text-align: center; position: sticky; top: 84px; }
     @media (max-width: 920px) { .plant-media-card { position: static; } }
     .media-title { font-family: 'Architects Daughter', cursive; font-size: clamp(20px, 2.4vw, 24px); color: #ebd7a7; margin: 0 0 14px; text-align: center; }
+    .oil-media {
+      position: relative; width: 100%; height: 310px; border-radius: 14px; overflow: hidden;
+      background: #08100c; border: 1px solid rgba(235, 215, 167, 0.22);
+      display: flex; align-items: center; justify-content: center;
+    }
+    @media (max-width: 600px) { .oil-media { height: 240px; } }
+    .oil-media img { width: 100%; height: 100%; object-fit: contain; display: block; }
+    .gallery-btn {
+      position: absolute; bottom: 10px; width: 32px; height: 32px; border-radius: 50%;
+      border: 1px solid rgba(235, 215, 167, 0.45); background: rgba(8, 16, 12, 0.72);
+      color: #fff; font-size: 14px; cursor: pointer; display: flex; align-items: center; justify-content: center; z-index: 2;
+    }
+    .gallery-btn:hover { background: rgba(235, 215, 167, 0.85); color: #0b1410; }
+    .gallery-btn.prev { left: 10px; }
+    .gallery-btn.next { right: 10px; }
+    .thumb-strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin: 12px 0 16px; }
+    .thumb-strip img { width: 100%; height: 54px; object-fit: cover; border-radius: 8px; cursor: pointer; opacity: 0.62; border: 2px solid transparent; transition: all 0.2s ease; }
+    .thumb-strip img.active, .thumb-strip img:hover { opacity: 1; border-color: #ebd7a7; }
+    .kudret-video-box {
+      margin: 22px 0 24px; padding: 12px; border-radius: 16px;
+      background: rgba(8, 16, 12, 0.72); border: 1px solid rgba(235, 215, 167, 0.25);
+    }
+    .kudret-video { width: 100%; max-height: 440px; border-radius: 12px; display: block; background: #000; }
     .product-image { width: 100%; max-height: 360px; object-fit: cover; border-radius: 14px; border: 1px solid rgba(235, 215, 167, 0.22); display: block; margin-bottom: 16px; }
     .feature-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0 0 14px; }
     .feature-pill { background: rgba(235, 215, 167, 0.08); border: 1px solid rgba(235, 215, 167, 0.25); border-radius: 8px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 12px; color: #f6ead0; padding: 7px 6px; }
@@ -151,7 +174,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <main class="product-layout">
     <aside class="plant-media-card">
       <h2 class="media-title">🌿 Kudret Narı (300 ml)</h2>
-      <img src="/images/kudretnari.jpg" alt="Kudret Narı (Momordica charantia) - Mədə, bağırsaq və şəkər əleyhinə təbii bitki" class="product-image">
+      <div class="oil-media">
+        <button type="button" class="gallery-btn prev" onclick="stepQudret(-1)" aria-label="Əvvəlki şəkil">❮</button>
+        <img id="qudret-main" src="/images/qudret-nari1.webp" alt="Kudret Narı (Momordica charantia) – 300 ml təbii qarışım">
+        <button type="button" class="gallery-btn next" onclick="stepQudret(1)" aria-label="Növbəti şəkil">❯</button>
+      </div>
+
+      <div class="thumb-strip" id="qudret-thumbs">
+        <img src="/images/qudret-nari1.webp" alt="Kudret Narı 1" class="active" onclick="setQudret(0)">
+        <img src="/images/qudret-nari2.webp" alt="Kudret Narı 2" loading="lazy" onclick="setQudret(1)">
+        <img src="/images/qudret-nari3.webp" alt="Kudret Narı 3" loading="lazy" onclick="setQudret(2)">
+        <img src="/images/qudret-nari4.webp" alt="Kudret Narı 4" loading="lazy" onclick="setQudret(3)">
+        <img src="/images/qudret-nari5.webp" alt="Kudret Narı 5" loading="lazy" onclick="setQudret(4)">
+      </div>
 
       <div class="feature-strip">
         <div class="feature-pill">100% Təbii</div>
@@ -193,6 +228,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <li>Bitki mənşəli bioaktiv maddələr</li>
       </ul>
       <p>mövcuddur. Məhz bu maddələr onun sağlamlıqla bağlı təsirlərini izah edir.</p>
+
+      <div class="kudret-video-box">
+        <video id="kudretVideo" class="kudret-video" muted playsinline loop controls preload="metadata" poster="/images/qudret-nari1.webp">
+          <source src="/images/kudretnari.mp4" type="video/mp4">
+        </video>
+      </div>
 
       <h2>🍽️ Mədə üçün faydaları</h2>
       <p>Qüdrət narı ən çox mədə problemləri üçün istifadə olunur.</p>
@@ -335,5 +376,35 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <a class="wa-float" href="https://wa.me/994705470947?text=Salam!%20Bitki%20m%C9%99hsullar%C4%B1%20haqq%C4%B1nda%20m%C9%99lumat%20almaq%20ist%C9%99yir%C9%99m" target="_blank" rel="noopener" aria-label="WhatsApp ilə əlaqə">
   <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="#fff" d="M16 2C8.27 2 2 8.27 2 16c0 2.44.65 4.72 1.77 6.7L2 30l7.52-1.73A13.94 13.94 0 0 0 16 30c7.73 0 14-6.27 14-14S23.73 2 16 2Zm7.6 19.4c-.32.9-1.87 1.73-2.56 1.84-.66.1-1.5.14-2.42-.15a22.2 22.2 0 0 1-2.19-.81C13.1 21.1 10.9 18.5 10.7 18.24c-.2-.26-1.62-2.15-1.62-4.1 0-1.94 1.02-2.9 1.38-3.3.36-.4.79-.5 1.05-.5l.75.01c.24.01.57-.09.89.68l1.14 2.78c.1.23.05.5-.06.7l-.44.57-.43.44c-.14.14-.29.3-.12.59.17.28.76 1.25 1.63 2.02 1.12.99 2.07 1.3 2.36 1.44.29.14.46.12.63-.07l1.02-1.16c.19-.22.38-.15.63-.06l2.91 1.37c.27.13.45.2.52.3.07.1.07.6-.25 1.5Z"/></svg>
 </a>
+<script>
+  const qudretImages = [
+    "/images/qudret-nari1.webp",
+    "/images/qudret-nari2.webp",
+    "/images/qudret-nari3.webp",
+    "/images/qudret-nari4.webp",
+    "/images/qudret-nari5.webp"
+  ];
+  let qudretIdx = 0;
+  function setQudret(idx) {
+    qudretIdx = (idx + qudretImages.length) % qudretImages.length;
+    document.getElementById("qudret-main").src = qudretImages[qudretIdx];
+    document.querySelectorAll("#qudret-thumbs img").forEach((img, i) => img.classList.toggle("active", i === qudretIdx));
+  }
+  function stepQudret(dir) { setQudret(qudretIdx + dir); }
+
+  const kv = document.getElementById("kudretVideo");
+  if (kv && "IntersectionObserver" in window) {
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          kv.play().catch(() => {});
+        } else {
+          kv.pause();
+        }
+      });
+    }, { threshold: 0.35 });
+    obs.observe(kv);
+  }
+</script>
 </body>
 </html>
