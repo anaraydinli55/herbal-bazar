@@ -75,6 +75,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .thumb-strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin: 12px 0 16px; }
     .thumb-strip img { width: 100%; height: 54px; object-fit: cover; border-radius: 8px; cursor: pointer; opacity: 0.62; border: 2px solid transparent; transition: all 0.2s ease; }
     .thumb-strip img.active, .thumb-strip img:hover { opacity: 1; border-color: #ebd7a7; }
+    .photo-showcase { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 22px 0 18px; }
+    .photo-showcase img { width: 100%; height: 185px; object-fit: cover; border-radius: 12px; border: 1px solid rgba(235, 215, 167, 0.28); cursor: pointer; transition: transform 0.2s; display: block; }
+    .photo-showcase img:hover { transform: scale(1.02); }
     .kudret-video-box {
       margin: 22px 0 24px; padding: 12px; border-radius: 16px;
       background: rgba(8, 16, 12, 0.72); border: 1px solid rgba(235, 215, 167, 0.25);
@@ -280,6 +283,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         • Qüdrət narı xərçəngi müalicə etmir.<br>
         • Onkoloji müalicəni əvəz edə bilməz.<br>
         • Sadəcə ümumi antioksidant təsir göstərə bilər.</p>
+      </div>
+
+      <div class="photo-showcase">
+        <img src="/images/qudret-nari2.webp" alt="Kudret Narı görünüş 2" loading="lazy" onclick="setQudret(1); window.scrollTo({top: 90, behavior: 'smooth'})">
+        <img src="/images/qudret-nari3.webp" alt="Kudret Narı görünüş 3" loading="lazy" onclick="setQudret(2); window.scrollTo({top: 90, behavior: 'smooth'})">
+        <img src="/images/qudret-nari4.webp" alt="Kudret Narı görünüş 4" loading="lazy" onclick="setQudret(3); window.scrollTo({top: 90, behavior: 'smooth'})">
+        <img src="/images/qudret-nari5.webp" alt="Kudret Narı görünüş 5" loading="lazy" onclick="setQudret(4); window.scrollTo({top: 90, behavior: 'smooth'})">
       </div>
 
       <h2>💪 İmmunitet sisteminə təsiri</h2>
