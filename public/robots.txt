@@ -36,3 +36,11 @@ User-agent: Google-Extended
 Allow: /
 
 Sitemap: https://www.herbal-az.store/sitemap.xml
+
+# Epochal
+User-agent: Epochal-Search
+Allow: /
+
+User-agent: Epochal-User
+Allow: /
+
