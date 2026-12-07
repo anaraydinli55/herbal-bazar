@@ -20,7 +20,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="msapplication-TileColor" content="#0b1410">
 <meta name="theme-color" content="#0b1410">
 <meta name="description" content="Herbal Store – Azərbaycanda 100% təbii bitki çayları, soyuq pres yağlar, şəfalı bitkilər, müalicəvi məcunlar və bitki sabunlarının onlayn satışı.">
-  <link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&display=swap" rel="stylesheet">
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Architects+Daughter&display=swap" as="style" onload="this.onload=null;this.rel=\'stylesheet\'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="herbal-bazar.css">
   <style>
     /* Temel stil */
@@ -318,7 +319,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <div class="slides">
     <!-- Slider 1 -->
     <div class="slide">
-      <video autoplay muted loop>
+      <video autoplay muted loop playsinline preload="metadata">
         <source src="images/Tebii-Caylar-1.mp4" type="video/mp4">
       </video>
       <div class="slide-content">
@@ -329,7 +330,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     <!-- Slider 2 -->
     <div class="slide">
-      <video autoplay muted loop>
+      <video muted loop playsinline preload="none">
         <source src="images/Tebii-Caylar-2.mp4" type="video/mp4">
       </video>
       <div class="slide-content">
@@ -340,7 +341,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     <!-- Slider 3 -->
     <div class="slide">
-      <video autoplay muted loop>
+      <video muted loop playsinline preload="none">
         <source src="images/Tebii-Caylar-3.mp4" type="video/mp4">
       </video>
       <div class="slide-content">
@@ -362,79 +363,79 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <h2>🌿 Herbal Bazar Məhsulları</h2>
   <div class="products">
     <div class="card">
-      <img src="images/mehsul1.jpg" alt="Herbal Store Təbii Bitki Çayları">
+      <img src="images/mehsul1.jpg" alt="Herbal Store Təbii Bitki Çayları" loading="lazy" decoding="async">
       <h3>Bitki Çayları</h3>
       <p><strong>Orqanik və təbii bitkilər paketlərdə.</strong></p>
       <a href="/bitkiler.html" class="card-btn">Daha Ətraflı</a>
     </div>
     <div class="card">
-      <img src="images/yaglar.jpeg" alt="qatqısız təbii bitki yağları orqanik">
+      <img src="images/yaglar.jpeg" alt="qatqısız təbii bitki yağları orqanik" loading="lazy" decoding="async">
       <h3>100% Saf Toxum Yağları</h3>
       <p><strong>Qarazirə - Çaytikanı - Balqabaq - Küngüt - Kətan - Qoz - Badam - Fındıq</strong></p>
       <a href="/yagsixma" class="card-btn">Daha Ətraflı</a>
     </div>
     <div class="card">
-      <img src="images/qudret-nari1.webp" alt="Təbii Qarışımlar və Müalicəvi Məcunlar">
+      <img src="images/qudret-nari1.webp" alt="Təbii Qarışımlar və Müalicəvi Məcunlar" loading="lazy" decoding="async">
       <h3>Təbii Qarışımlar</h3>
       <p><strong>Müalicəvi məcunlar və qarışımlar.</strong></p>
       <a href="kudretnari.html" class="card-btn">Məhsulu gör</a>
     </div>
         <div class="card">
-      <img src="images/sular.jpg" alt="Damcılatma Üsulu ilə Təbii Bitki Suları">
+      <img src="images/sular.jpg" alt="Damcılatma Üsulu ilə Təbii Bitki Suları" loading="lazy" decoding="async">
       <h3>Bitki suları</h3>
       <p><strong>Damcılatma yolu ilə çəkilib.</strong></p>
       <a href="/bitki-sulari/" class="card-btn">Məhsulu gör</a>
     </div>
     <div class="card">
-      <img src="images/sabun.jpg" alt="100% Təbii Bitki Sabunları">
+      <img src="images/sabun.jpg" alt="100% Təbii Bitki Sabunları" loading="lazy" decoding="async">
       <h3>Təbii bitki sabunları</h3>
       <p><strong>100% təbii sabunlar.</strong></p>
       <a href="/sabunlar/" class="card-btn">Məhsulu gör</a>
     </div>
     <div class="card">
-      <img src="images/sampun.jpg" alt="Saç Tökülməsinə Qarşı Təbii Şampunlar">
+      <img src="images/sampun.jpg" alt="Saç Tökülməsinə Qarşı Təbii Şampunlar" loading="lazy" decoding="async">
       <h3>Təbii Şampunlar</h3>
       <p><strong>Saç baxımı və tökülməsinə qarşı şampunlar.</strong></p>
       <a href="/sampunlar/" class="card-btn">Məhsulu gör</a>
       </div>
     <div class="card">
-      <img src="images/ginsengli1.jpg" alt="jenşenli qarışım arı südü">
+      <img src="images/ginsengli1.jpg" alt="jenşenli qarışım arı südü" loading="lazy" decoding="async">
       <h3>Ginseng - Arı Südü - Propolis</h3>
       <p><strong>Enerji - İmmunitet - Ümumi Bərpa</strong></p>
       <a href="/ari-sudu-bal-polen-propolis-qirmizi-jensen.html" class="card-btn">Məhsulu gör</a>
     </div>
     <div class="card">
-      <img src="images/ginsengli.jpg" alt="arı südü bal arı tozu propolis">
+      <img src="images/ginsengli.jpg" alt="arı südü bal arı tozu propolis" loading="lazy" decoding="async">
       <h3>Arı südü - Polen - Bal - Jenşen</h3>
       <p><strong>Fiziki və zehni yorğunluğa.</strong></p>
       <a href="/ari-sudu-bal-polen-propolis-qirmizi-jensen.html" class="card-btn">Məhsulu gör</a>
     </div>
     <div class="card">
-      <img src="images/krem.jpg" alt="Bitki kremləri təbii saf">
+      <img src="images/krem.jpg" alt="Bitki kremləri təbii saf" loading="lazy" decoding="async">
       <h3>Bitki tərkibli kremlər</h3>
       <p><strong>Bitkisəl müalicəvi əl - üz - bədən kremləri.</strong></p>
       <a href="/ayarlar.html" class="card-btn">Məhsulu gör</a>
     </div>
         <div class="card">
-      <img src="images/enfoil.jpg" alt="Qarmarit qaymarit əleyhinə damcı">
+      <img src="images/enfoil.jpg" alt="Qarmarit qaymarit əleyhinə damcı" loading="lazy" decoding="async">
       <h3>Enfoil qaymarit əleyhinə - Sinuzit</h3>
       <p><strong>Burun açıcı iltihab əleyhinə damcı.</strong></p>
       <a href="/ayarlar.html" class="card-btn">Məhsulu gör</a>
     </div>
     <div class="card">
-      <img src="images/tala.jpg" alt="qarışqa yumurtası yağı tük əleyhinə">
+      <img src="images/tala.jpg" alt="qarışqa yumurtası yağı tük əleyhinə" loading="lazy" decoding="async">
       <h3>Ecazkar yağlar</h3>
       <p><strong>Müalicəvi təsirə malik təbii yağlar.</strong></p>
       <a href="/ayarlar.html" class="card-btn">Məhsulu gör</a>
     </div>
        <div class="card">
-      <img src="images/caytikani.jpeg" alt="Çaytikanı yağı Oblepixa yağı облепиховое масло">
+      <img src="images/caytikani.jpeg" alt="Çaytikanı yağı Oblepixa yağı облепиховое масло" loading="lazy" decoding="async">
       <h3>Çaytikanı Yağı - облепиховое масло</h3>
       <p>Mədə xorasında və qastrittə kömək edir<strong>.</strong></p>
       <a href="/ayarlar.html" class="card-btn">Məhsulu gör</a>
     </div>
       <div class="card">
-      <img src="images/ari-sutu.jpg" alt="arı südü tubik 10 ədəd">
+      <img src="images/ari-sutu.jpg" alt="arı südü tubik 10 ədəd" loading="lazy" decoding="async">
       <h3>Arı Südü</h3>
       <p><strong>Arı südü hüceyrələrin enerji mübadiləsini dəstəkləyir.</strong></p>
       <a href="/ayarlar.html" class="card-btn">Məhsulu gör</a>
@@ -497,7 +498,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <div class="instagram-footer">
   <a href="https://instagram.com/derman_bitkileri" target="_blank">
-    <img src="images/instaqram1.jpg" alt="Instagram">
+    <img src="images/instaqram1.jpg" alt="Instagram" loading="lazy" decoding="async">
     Instagram
   </a>
 </div>
@@ -510,5 +511,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <a class="wa-float" href="https://wa.me/994705470947?text=Salam!%20Bitki%20m%C9%99hsullar%C4%B1%20haqq%C4%B1nda%20m%C9%99lumat%20almaq%20ist%C9%99yir%C9%99m" target="_blank" rel="noopener" aria-label="WhatsApp ilə əlaqə">
   <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path fill="#fff" d="M16 2C8.27 2 2 8.27 2 16c0 2.44.65 4.72 1.77 6.7L2 30l7.52-1.73A13.94 13.94 0 0 0 16 30c7.73 0 14-6.27 14-14S23.73 2 16 2Zm7.6 19.4c-.32.9-1.87 1.73-2.56 1.84-.66.1-1.5.14-2.42-.15a22.2 22.2 0 0 1-2.19-.81C13.1 21.1 10.9 18.5 10.7 18.24c-.2-.26-1.62-2.15-1.62-4.1 0-1.94 1.02-2.9 1.38-3.3.36-.4.79-.5 1.05-.5l.75.01c.24.01.57-.09.89.68l1.14 2.78c.1.23.05.5-.06.7l-.44.57-.43.44c-.14.14-.29.3-.12.59.17.28.76 1.25 1.63 2.02 1.12.99 2.07 1.3 2.36 1.44.29.14.46.12.63-.07l1.02-1.16c.19-.22.38-.15.63-.06l2.91 1.37c.27.13.45.2.52.3.07.1.07.6-.25 1.5Z"/></svg>
 </a>
+<script>
+(function(){
+  var slidesEl = document.querySelector('.slides');
+  var vids = document.querySelectorAll('.slides .slide video');
+  if (!slidesEl || !vids.length) return;
+  new MutationObserver(function(){
+    var m = /translateX\(-?(\d+)%\)/.exec(slidesEl.style.transform || '');
+    var cur = m ? Math.round(parseInt(m[1], 10) / 100) : 0;
+    vids.forEach(function(v, i){
+      if (i === cur) { v.play().catch(function(){}); }
+      else { v.pause(); }
+    });
+  }).observe(slidesEl, { attributes: true, attributeFilter: ['style'] });
+})();
+</script>
 </body>
 </html>
