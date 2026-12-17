@@ -272,6 +272,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .wa-float svg{width:28px;height:28px;display:block}
 @media(max-width:768px){.wa-float{bottom:calc(16px + env(safe-area-inset-bottom,0px));right:16px;width:48px;height:48px}.wa-float svg{width:24px;height:24px}}
 </style>
+<style id="card-img-fix">
+.card > img,
+.card > a > img {
+  width: 100%;
+  height: 240px;
+  object-fit: contain;
+  background: #08100c;
+  border-radius: 10px;
+  display: block;
+}
+@media (max-width: 600px) {
+  .card > img,
+  .card > a > img {
+    height: auto;
+    max-height: 360px;
+  }
+}
+</style>
 </head>
 
 <body>
