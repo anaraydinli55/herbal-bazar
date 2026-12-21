@@ -137,22 +137,26 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .himalaya-slider-wrap {
   position: relative;
   width: 100%;
-  border-radius: 12px;
+  height: 220px;
+  border-radius: 10px;
   overflow: hidden;
-  background: #000;
+  background: #0b0f0d;
+  flex-shrink: 0;
 }
 
 .himalaya-slider {
   display: flex;
+  width: 100%;
+  height: 100%;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   scroll-behavior: smooth;
   -webkit-overflow-scrolling: touch;
-  scrollbar-width: none; /* Firefox */
+  scrollbar-width: none;
 }
 
 .himalaya-slider::-webkit-scrollbar {
-  display: none; /* Chrome / Safari */
+  display: none;
 }
 
 .himalaya-slider img {
@@ -161,64 +165,52 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   height: 220px;
   object-fit: cover;
   scroll-snap-align: start;
-  border-radius: 12px;
+  border-radius: 10px;
+  display: block;
   user-select: none;
 }
 
-.slider-btn {
+.card .himalaya-slider-wrap .slider-btn {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
-  background: rgba(0, 0, 0, 0.65);
-  color: #fff;
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  width: 32px;
-  height: 32px;
+  margin: 0;
+  padding: 0;
+  width: 30px;
+  height: 30px;
   border-radius: 50%;
-  cursor: pointer;
-  font-size: 16px;
+  background: rgba(12, 18, 15, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
   line-height: 1;
   display: flex;
   align-items: center;
   justify-content: center;
+  cursor: pointer;
   z-index: 2;
+  transition: background 0.2s, transform 0.2s;
 }
 
-.slider-btn.prev { left: 8px; }
-.slider-btn.next { right: 8px; }
+.card .himalaya-slider-wrap .slider-btn:hover {
+  background: rgba(142, 68, 173, 0.92);
+}
+
+.card .himalaya-slider-wrap .slider-btn.prev { left: 8px; }
+.card .himalaya-slider-wrap .slider-btn.next { right: 8px; }
 
 .slider-counter {
   position: absolute;
   bottom: 8px;
-  right: 10px;
-  background: rgba(0, 0, 0, 0.7);
-  color: #ffb37a;
-  font-size: 12px;
-  padding: 3px 8px;
-  border-radius: 12px;
+  right: 8px;
+  background: rgba(12, 18, 15, 0.78);
+  color: #ebd7a7;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
   pointer-events: none;
-}
-
-.himalaya-price-tag {
-  display: inline-block;
-  margin: 8px 0;
-  padding: 5px 12px;
-  background: #2b1810;
-  border: 1px solid #ff944d;
-  color: #ffb37a;
-  border-radius: 8px;
-  font-size: 14px;
-  font-weight: 700;
-}
-
-.himalaya-card-link {
-  text-decoration: none;
-  color: inherit;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  flex: 1;
-  width: 100%;
 }
       
   </style>
@@ -510,9 +502,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     </div>
     <!-- HİMALAY DUZ LAMPASI KARTI (11 ŞƏKİLLİ) -->
     <div class="card himalaya-card">
-  <div class="himalaya-slider-wrap">
-    <button type="button" class="slider-btn prev" onclick="slideHimalaya(this, -1)" aria-label="Əvvəlki şəkil">❮</button>
-    <div class="himalaya-slider" onscroll="updateHimalayaCounter(this)">
+      <div class="himalaya-slider-wrap">
+        <button type="button" class="slider-btn prev" onclick="slideHimalaya(this, -1)" aria-label="Əvvəlki şəkil">❮</button>
+        <div class="himalaya-slider" onscroll="updateHimalayaCounter(this)">
       <img src="/images/himalaya-15.webp" alt="Himalay duz lampası 1" loading="lazy">
       <img src="/images/himalaya-1.webp" alt="Himalay duz lampası 2" loading="lazy">
       <img src="/images/himalaya-13.webp" alt="Himalay duz lampası 3" loading="lazy">
@@ -525,21 +517,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <img src="/images/himalaya-10.webp" alt="Himalay duz lampası 10" loading="lazy">
       <img src="/images/himalaya-11.webp" alt="Himalay duz lampası 11" loading="lazy">
     </div>
-    <button type="button" class="slider-btn next" onclick="slideHimalaya(this, 1)" aria-label="Növbəti şəkil">❯</button>
-    <span class="slider-counter">1 / 11</span>
-  </div>
-
-  <!-- Kartın məzmununa kliklədikdə ətraflı səhifəyə keçir -->
-  <a href="himalay-duz-lampasi" class="himalaya-card-link">
-    <h3>🏔️ Himalay Duz Lampası</h3>
-    <div class="himalaya-price-tag">1 kq = 15 AZN (Qiymət çəkiyə görə dəyişir)</div>
-    <p>
-      Pakistandan gətirilmiş 100% təbii kristal duz lampası. Sağa sürüşdürərək bütün modellərə baxın,
-      tarixi, hazırlanması və faydaları üçün klikləyin.
-    </p>
-    <button type="button">Ətraflı incələ</button>
-  </a>
-</div>
+        <button type="button" class="slider-btn next" onclick="slideHimalaya(this, 1)" aria-label="Növbəti şəkil">❯</button>
+        <span class="slider-counter">1 / 11</span>
+      </div>
+      <h3>Himalay Duz Lampası</h3>
+      <p><strong>1 kq = 15 AZN — Pakistan kristal duz lampası; təmiz hava və rahat yuxu dəstəyi.</strong></p>
+      <a href="/himalay-duz-lampasi" class="card-btn">Ətraflı incələ</a>
+    </div>
     <div class="card">
       <img src="/images/3_bitki_qarisimi.webp" alt="Künzlenin böyrək çayı resepti – Altınbaşak, Yoğurtotu, Sarı ballıbaba" loading="lazy" decoding="async">
       <h3>Künzlenin böyrək resepti</h3>
