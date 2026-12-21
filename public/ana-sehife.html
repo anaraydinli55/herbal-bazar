@@ -58,43 +58,53 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   
   <!-- Structured Data - Organization -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Herbal Bazar",
-    "url": "https://www.herbal-bazar.vercel.app",
-    "logo": "https://www.herbal-bazar.vercel.app/images/logo.png",
-    "description": "Azərbaycanda təbii bitki məhsulları və orqanik çaylar satışı",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Azerbaijan",
-      "addressCountry": "AZ"
-    },
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "telephone": "+994-70-547-09-47",
-      "contactType": "customer service",
-      "availableLanguage": ["Azerbaijani", "Russian"]
-    },
-    "sameAs": [
-      "https://instagram.com/derman_bitkileri"
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Herbal Bazar",
+  "url": "https://www.herbal-bazar.vercel.app",
+  "logo": "https://www.herbal-bazar.vercel.app/images/logo.png",
+  "description": "Azərbaycanda təbii bitki məhsulları və orqanik çaylar satışı",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Şəki",
+    "addressRegion": "Şəki",
+    "addressCountry": "AZ"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+994-70-547-09-47",
+    "contactType": "customer service",
+    "availableLanguage": [
+      "Azerbaijani",
+      "Russian"
     ]
-  }
-  </script>
+  },
+  "sameAs": [
+    "https://instagram.com/derman_bitkileri"
+  ],
+  "telephone": "+994705470947",
+  "areaServed": [
+    "Şəki",
+    "Bakı",
+    "Azərbaycan"
+  ]
+}
+</script>
   
   <!-- Structured Data - WebSite -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "url": "https://www.herbal-bazar.vercel.app",
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": "https://www.herbal-bazar.vercel.app/search?q={search_term_string}",
-      "query-input": "required name=search_term_string"
-    }
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "url": "https://www.herbal-bazar.vercel.app",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.herbal-bazar.vercel.app/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
   }
-  </script>
+}
+</script>
   
   <style>
     /* Reset və əsas stil */
@@ -745,6 +755,61 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .wa-float svg{width:28px;height:28px;display:block}
 @media(max-width:768px){.wa-float{bottom:calc(16px + env(safe-area-inset-bottom,0px));right:16px;width:48px;height:48px}.wa-float svg{width:24px;height:24px}}
 </style>
+  <meta name="geo.region" content="AZ-SAK">
+  <meta name="geo.placename" content="Şəki, Azərbaycan">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Ana səhifə",
+          "item": "https://www.herbal-az.store/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Herbal Bazar - Təbii Bitki Məhsulları, Orqanik Çaylar və Yağlar",
+          "item": "https://www.herbal-az.store/ana-sehife.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Herbal Bazar - Təbii Bitki Məhsulları, Orqanik Çaylar və Yağlar nə üçün istifadə olunur və qiyməti nə qədərdir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Herbal Bazar - Azərbaycanda təbii bitki məhsulları, orqanik çaylar, saf toxum yağları, arı məhsulları və bitki kremləri. Bakıda çatdırılma. 100% təbii və orqanik."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Herbal Bazar - Təbii Bitki Məhsulları, Orqanik Çaylar və Yağlar haradan göndərilir və Bakıya, bölgələrə çatdırılma necə olur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Herbal Bazar satış nöqtəsi Şəki şəhərində yerləşir. Məhsullar Şəkidən Azərpoçt (Bakıya 2–3 iş günü, bölgələrə 3–4 iş günü, 2–3 AZN) və ya Morex / Expargo karqo (4–5 AZN) ilə göndərilir. Bakı ərazisində metrolara kuryer ilə çatdırılma mümkündür."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Herbal Bazar - Təbii Bitki Məhsulları, Orqanik Çaylar və Yağlar necə sifariş etmək olar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "WhatsApp (+994 70 547 09 47) və ya zəng vasitəsilə birbaşa sifariş verə bilərsiniz."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
